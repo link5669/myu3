@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/REACH-Cover-Credits.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/REACH-Cover-Credits");
 
 function Reach() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,11 +22,11 @@ function Reach() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/t807kcz744ecd9dnqn17c/ADuPJjxq5qx7vFBVu_7LZEk/REACH%20T01v1-M01-02%20Big%20Purple%20Squishy%20Kaiju.wav?rlkey=2dohbo4r4bf3tq8v1z3m11cm8&e=1&dl=0";
+    audioUrl("REACH T01v1-M01-02 Big Purple Squishy Kaiju.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/t807kcz744ecd9dnqn17c/ABWoKdZbMW1MDYz03TP4eGA/REACH%20T02v1-M03-04%20The%20Claws%20of%20Death%21.wav?rlkey=2dohbo4r4bf3tq8v1z3m11cm8&e=1&dl=0";
+    audioUrl("REACH T02v1-M03-04 The Claws of Death!.mp3");
   const track3 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/t807kcz744ecd9dnqn17c/AIutMmkCarfduNr5LgUYRiQ/REACH%20T03v1-M05%20Play%20Again.wav?rlkey=2dohbo4r4bf3tq8v1z3m11cm8&e=1&dl=0";
+    audioUrl("REACH T03v1-M05 Play Again.mp3");
   const trackInfo = [
     {
       title: "Big Purple Squishy Kaiju",

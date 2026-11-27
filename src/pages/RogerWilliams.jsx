@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/RRWW_Album.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/RRWW_Album");
 
 function RogerWilliams() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,13 +22,13 @@ function RogerWilliams() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/powqm9kexg448ybcq7m42/ACmaJWcnkzSGzanbMt7cGs8/RRWW%20T01v1%20The%20Rock.wav?rlkey=bfh7c3j4j4r19k0p97xldbrzg&e=1&dl=0";
+    audioUrl("RRWW T01v1 The Rock.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/powqm9kexg448ybcq7m42/ALFZZNkqDexz_9RUtRwtn0s/RRWW%20T02v1%20Jazz%20Lounge.wav?rlkey=bfh7c3j4j4r19k0p97xldbrzg&e=1&dl=0";
+    audioUrl("RRWW T02v1 Jazz Lounge.mp3");
   const track3 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/powqm9kexg448ybcq7m42/ACCP2eyRdeMMTbSYIxkxLSY/RRWW%20T03v1%20The%20Boneless.wav?rlkey=bfh7c3j4j4r19k0p97xldbrzg&e=1&dl=0";
+    audioUrl("RRWW T03v1 The Boneless.mp3");
   const track4 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/powqm9kexg448ybcq7m42/AAAPpxmv6_bNme1ZOw0DMNM/RRWW%20T04v1%20Ice%20Cube.wav?rlkey=bfh7c3j4j4r19k0p97xldbrzg&e=1&dl=0";
+    audioUrl("RRWW T04v1 Ice Cube.mp3");
   const trackInfo = [
     {
       title: "The Rock",

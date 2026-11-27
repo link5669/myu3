@@ -7,6 +7,7 @@ import Quote from "./components/Quote";
 import MarcFooter from "./components/Footer";
 import { config } from "react-spring";
 import ListRebuild from "./components/ListRebuild";
+import { imageUrl } from "./media";
 
 function App() {
   const [width, height] = [window.screen.width, window.screen.height];
@@ -83,7 +84,7 @@ function App() {
         <Container>
           <Row>
             <Col style={{ display: isMobile ? "none" : "" }}>
-              <img style={{ width: "100%" }} src={require("./marc_yu.jpeg")} />
+              <img style={{ width: "100%" }} src={imageUrl("marc_yu")} />
             </Col>
             <Col>
               <div className="textbox">
@@ -115,7 +116,7 @@ function App() {
               </div>
               <img
                 style={{ width: "100%", display: isMobile ? "" : "none" }}
-                src={require("./marc_yu.jpeg")}
+                src={imageUrl("marc_yu")}
               />
             </Col>
           </Row>

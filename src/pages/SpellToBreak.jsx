@@ -4,13 +4,15 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/esm/Col";
 import MarcNavbar from "../components/Navbar";
 import MarcFooter from "../components/Footer";
-import btrp from "../assets/spell.png";
 import "react-h5-audio-player/lib/styles.css";
 import { useEffect, useState } from "react";
 import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
+import { imageUrl, audioUrl } from "../media";
+
+const btrp = imageUrl("assets/spell");
 
 function SpellToBreak() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -18,9 +20,9 @@ function SpellToBreak() {
   const [youTubeMouseOver, setYouTubeMouseOver] = useState(false);
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
-  const track1 = "https://www.dl.dropboxusercontent.com/scl/fo/9l4bsfopdettu2x3vl5ra/AIOPPq6wZbo2jWVkQr4kHy8/ASTB-T01v1%20M01%20Under%20A%20Spell.wav?rlkey=xaf3atxyxaxqmtn0afz5urp38&dl=0"
-  const track2 = "https://www.dl.dropboxusercontent.com/scl/fo/9l4bsfopdettu2x3vl5ra/AMDK89cKg6dGyrt14tgRZHA/ASTB-T02v1%20M02%20It%20Takes%20A%20Village.wav?rlkey=xaf3atxyxaxqmtn0afz5urp38&dl=0"
-  const track3 = "https://www.dl.dropboxusercontent.com/scl/fo/9l4bsfopdettu2x3vl5ra/AIKebOI8IRy3cDaTjo0-Jzk/ASTB-T03v1%20M03%20Luna%20and%20Sol.wav?rlkey=xaf3atxyxaxqmtn0afz5urp38&dl=0"
+  const track1 = audioUrl("ASTB-T01v1 M01 Under A Spell.mp3")
+  const track2 = audioUrl("ASTB-T02v1 M02 It Takes A Village.mp3")
+  const track3 = audioUrl("ASTB-T03v1 M03 Luna and Sol.mp3")
 
   const trackInfo = [
     {

@@ -9,8 +9,10 @@ import { useEffect, useState } from "react";
 import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
-import sprout from "../assets/Sprout.png"
 import TrackList from "../components/TrackList";
+import { imageUrl, audioUrl } from "../media";
+
+const sprout = imageUrl("assets/Sprout");
 
 function Sprout() {
     const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -18,8 +20,8 @@ function Sprout() {
     const [youTubeMouseOver, setYouTubeMouseOver] = useState(false);
     const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
-    const track1 = "https://www.dl.dropboxusercontent.com/scl/fo/11zqhjt06leqfuijzmm6p/AA6cRyJH6fBgGdwLLuStNVo/SPRT-T01v1%20M01%20Growth%20Spurt.wav?rlkey=j6ur7tpfkr3yd7h98t6622rld&dl=0"
-    const track2 = "https://www.dl.dropboxusercontent.com/scl/fo/11zqhjt06leqfuijzmm6p/AL6I0UnhJ9Oa0Xv3appZqAA/SPRT-T02v1%20M02%20Sprout%20%28End%20Titles%29.wav?rlkey=j6ur7tpfkr3yd7h98t6622rld&dl=0"
+    const track1 = audioUrl("SPRT-T01v1 M01 Growth Spurt.mp3")
+    const track2 = audioUrl("SPRT-T02v1 M02 Sprout (End Titles).mp3")
 
     const trackInfo = [
         {

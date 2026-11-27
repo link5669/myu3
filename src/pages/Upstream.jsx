@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import upstream from "../assets/upstream_69.png";
+import { imageUrl } from "../media";
+
+const upstream = imageUrl("assets/upstream_69");
 
 const Upstream = () => {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);

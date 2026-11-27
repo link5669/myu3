@@ -4,13 +4,15 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/esm/Col";
 import MarcNavbar from "../components/Navbar";
 import MarcFooter from "../components/Footer";
-import btrp from "../assets/AFTL Album Cover.jpg";
 import "react-h5-audio-player/lib/styles.css";
 import { useEffect, useState } from "react";
 import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
+import { imageUrl, audioUrl } from "../media";
+
+const btrp = imageUrl("assets/AFTL Album Cover");
 
 function Afterlife() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -18,9 +20,9 @@ function Afterlife() {
   const [youTubeMouseOver, setYouTubeMouseOver] = useState(false);
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
-  const track1 = "https://www.dl.dropboxusercontent.com/scl/fo/0r7elb78rbdxcxfk050wm/AL06lHFpLnOVi3T7HxJ-ryg/AFTL%20T01v1%20M04v4%20Afterlife%20Redux.wav?rlkey=9owcj0luzeqtj7ojarikwxlxd&dl=0"
-  const track2 = "https://www.dl.dropboxusercontent.com/scl/fo/0r7elb78rbdxcxfk050wm/AER2e4CkekHD9MNpm5m5JDU/AFTL%20T02v1%20M01v3-M02v1%20Bad%20Day%3F%20%3A%20Bzzt%20Bzzt%21.wav?rlkey=9owcj0luzeqtj7ojarikwxlxd&dl=0"
-  const track3 = "https://www.dl.dropboxusercontent.com/scl/fo/0r7elb78rbdxcxfk050wm/AD8J3Ka0yKJhgaBG-QSaq54/AFTL%20T03v1%20M03v2%20Badder%20Day..wav?rlkey=9owcj0luzeqtj7ojarikwxlxd&dl=0"
+  const track1 = audioUrl("AFTL T01v1 M04v4 Afterlife Redux.mp3")
+  const track2 = audioUrl("AFTL T02v1 M01v3-M02v1 Bad Day? - Bzzt Bzzt!.mp3")
+  const track3 = audioUrl("AFTL T03v1 M03v2 Badder Day..mp3")
 
   const trackInfo = [
     {

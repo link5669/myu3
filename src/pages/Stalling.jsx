@@ -4,15 +4,17 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/esm/Col";
 import MarcNavbar from "../components/Navbar";
 import MarcFooter from "../components/Footer";
-import shp from "../assets/STL+Album+Cover.png";
 import "react-h5-audio-player/lib/styles.css";
-import tochter from "../assets/stalling/T01v1 M03-04 Bel Defecanto.wav";
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router";
 import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
+import { imageUrl, audioUrl } from "../media";
+
+const shp = imageUrl("assets/STL+Album+Cover");
+const tochter = audioUrl("T01v1 M03-04 Bel Defecanto.mp3");
 
 function Stalling() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -22,25 +24,25 @@ function Stalling() {
   const trackInfo = [
     {
       title: "Bel Defecanto",
-      track: require("../assets/stalling/T01v1 M03-04 Bel Defecanto.wav"),
+      track: audioUrl("T01v1 M03-04 Bel Defecanto.mp3"),
       index: "1",
       length: "1:18",
     },
     {
       title: "Overflowing Toilet Woes",
-      track: require("../assets/stalling/T02v1 M05v3 Overflowing Toilet Woes.wav"),
+      track: audioUrl("T02v1 M05v3 Overflowing Toilet Woes.mp3"),
       index: "2",
       length: "1:49",
     },
     {
       title: "Stall Jokes Aside...",
-      track: require("../assets/stalling/T03v1 M06v3 Stall Jokes Aside....wav"),
+      track: audioUrl("T03v1 M06v3 Stall Jokes Aside....mp3"),
       index: "3",
       length: "0:46",
     },
     {
       title: "At Shit's End",
-      track: require("../assets/stalling/T04v1 M10v4 At Shit's End.wav"),
+      track: audioUrl("T04v1 M10v4 At Shit's End.mp3"),
       index: "4",
       length: "1:00",
     },

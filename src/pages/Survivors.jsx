@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/SRVR-Album-Credits.jpg";
+import { imageUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/SRVR-Album-Credits");
 
 function Survivors() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);

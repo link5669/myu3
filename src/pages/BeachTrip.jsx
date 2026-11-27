@@ -4,13 +4,15 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/esm/Col";
 import MarcNavbar from "../components/Navbar";
 import MarcFooter from "../components/Footer";
-import btrp from "../assets/BTRP.png";
 import "react-h5-audio-player/lib/styles.css";
 import { useEffect, useState } from "react";
 import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
+import { imageUrl, audioUrl } from "../media";
+
+const btrp = imageUrl("assets/BTRP");
 
 function BeachTrip() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -18,12 +20,12 @@ function BeachTrip() {
   const [youTubeMouseOver, setYouTubeMouseOver] = useState(false);
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
-  const track1 = "https://www.dl.dropboxusercontent.com/scl/fo/dte9zsve4fxkho01tfz87/AOgf86bLGf12na2PdtA4-Ps/BTRP-T01v1%20M01%20Doggone%20Frog-Gone.wav?rlkey=9pir8lc9oe2et8ose038pnysf&dl=0"
-  const track2 = "https://www.dl.dropboxusercontent.com/scl/fo/dte9zsve4fxkho01tfz87/AF1ShKNcRcH-bvnET939gZs/BTRP-T02v1%20M04%20Just%20An%20Ornery%20Seagull.wav?rlkey=9pir8lc9oe2et8ose038pnysf&dl=0"
-  const track3 = "https://www.dl.dropboxusercontent.com/scl/fo/dte9zsve4fxkho01tfz87/APuEh1IUGt_dUlH8G0f3k90/BTRP-T03v1%20M02%20Well%20I%27ll%20Be....wav?rlkey=9pir8lc9oe2et8ose038pnysf&dl=0"
-  const track4 = "https://www.dl.dropboxusercontent.com/scl/fo/dte9zsve4fxkho01tfz87/ALX5oGWAzReSBO9I5NoqjqE/BTRP-T04v1%20M03S%20Apocalypse%20Country.wav?rlkey=9pir8lc9oe2et8ose038pnysf&dl=0"
-  const track5 = "https://www.dl.dropboxusercontent.com/scl/fo/dte9zsve4fxkho01tfz87/AFioyF54elPhvJfK6ONnZ7A/BTRP-T05v1%20M05%20The%20Beach%20Don%27t%20Rise.wav?rlkey=9pir8lc9oe2et8ose038pnysf&dl=0"
-  const track6 = "https://www.dl.dropboxusercontent.com/scl/fo/dte9zsve4fxkho01tfz87/AHh-ehvvRghH9gogoU2VRhQ/BTRP-T06v1%20M06%20Apocalypse%20Country%20%28End%20Titles%29%20%28ft.%20G%20Rockwell%29.wav?rlkey=9pir8lc9oe2et8ose038pnysf&dl=0"
+  const track1 = audioUrl("BTRP-T01v1 M01 Doggone Frog-Gone.mp3")
+  const track2 = audioUrl("BTRP-T02v1 M04 Just An Ornery Seagull.mp3")
+  const track3 = audioUrl("BTRP-T03v1 M02 Well I'll Be....mp3")
+  const track4 = audioUrl("BTRP-T04v1 M03S Apocalypse Country.mp3")
+  const track5 = audioUrl("BTRP-T05v1 M05 The Beach Don't Rise.mp3")
+  const track6 = audioUrl("BTRP-T06v1 M06 Apocalypse Country (End Titles) (ft. G Rockwell).mp3")
 
   const trackInfo = [
     {

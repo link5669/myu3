@@ -7,8 +7,10 @@ import MarcFooter from "../components/Footer";
 import "react-h5-audio-player/lib/styles.css";
 import { useEffect, useState } from "react";
 import NewAudioPlayer from "../components/AudioPlayer";
-import rots from "../assets/ROTS Album Cover.png"
 import TrackList from "../components/TrackList";
+import { imageUrl, audioUrl } from "../media";
+
+const rots = imageUrl("assets/ROTS Album Cover");
 
 function ROTS() {
     const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -16,7 +18,7 @@ function ROTS() {
     const [youTubeMouseOver, setYouTubeMouseOver] = useState(false);
     const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
-    const track1 = "https://www.dl.dropboxusercontent.com/scl/fi/uifjm1bauwvldiiuy76el/ROTS-DELTA-M01v2-Delta-Emblock-s-Theme.wav?rlkey=043vo2m4p7m7y3zu2vdnemhdw&e=1&dl=0"
+    const track1 = audioUrl("ROTS-DELTA-M01v2-Delta-Emblock-s-Theme.mp3")
     const trackInfo = [
         {
             title: "Ghosts (Delta's Theme)",

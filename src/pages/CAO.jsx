@@ -10,7 +10,9 @@ import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
-import cover from "../assets/covers/CLA-Album-Cover.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const cover = imageUrl("assets/covers/CLA-Album-Cover");
 
 function ClawsAndOrder() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -19,13 +21,13 @@ function ClawsAndOrder() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/tzf6pn1ib0y6j4twn4btq/AGX--xDMws3rV7QNZoTvdAs/CLA%20T01v1%20M01-M02%20Stealth%20Checked.wav?rlkey=2ci6tyu6naqsi9psva2kdfnkq&e=1&dl=0";
+    audioUrl("CLA T01v1 M01-M02 Stealth Checked.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/tzf6pn1ib0y6j4twn4btq/AEGjBYkfBqwZMMHYm3Hlwac/CLA%20T02v1%20M03-M04%20A%20Good%20Day%20To%20Pie.wav?rlkey=2ci6tyu6naqsi9psva2kdfnkq&e=1&dl=0";
+    audioUrl("CLA T02v1 M03-M04 A Good Day To Pie.mp3");
   const track3 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/tzf6pn1ib0y6j4twn4btq/AMgL3-vLK_PpZ4vO_kua394/CLA%20T03v1%20M05-M06%20Ye%20Olde%20Adventure%20Quest.wav?rlkey=2ci6tyu6naqsi9psva2kdfnkq&e=1&dl=0";
+    audioUrl("CLA T03v1 M05-M06 Ye Olde Adventure Quest.mp3");
   const track4 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/tzf6pn1ib0y6j4twn4btq/AEji_0OVOHAXQujULtFQ8x0?dl=0&e=1&preview=CLA+T04v1+M06B+A+Cautionary+Tale+of+Claws+and+Order.wav&rlkey=2ci6tyu6naqsi9psva2kdfnkq";
+    audioUrl("CLA T04v1 M06B A Cautionary Tale of Claws and Order.mp3");
 
   const trackInfo = [
     {

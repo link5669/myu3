@@ -5,24 +5,26 @@ import Col from "react-bootstrap/Col";
 import MarcNavbar from "../components/Navbar";
 import MarcFooter from "../components/Footer";
 import Credit from "../components/Credit";
-import bard from "../assets/Posters/A Bard's Tale Norse.png";
-import moonstruck from "../assets/Posters/Moonstruck.jpeg";
-import paris from "../assets/Posters/A Paris Proposal.jpg";
-import allistair from "../assets/Posters/Alistair.jpg";
-import marvel from "../assets/Posters/Avengers Campus.jpg";
-import ceiba from "../assets/Posters/Ceiba Y Sus Raíces Taínas.jpg";
-import ridley from "../assets/Posters/Ridley Jones.jpg";
-import stalling from "../assets/Posters/Stalling.png";
-import interfac from "../assets/Posters/Through the Interface.jpg";
-import dreamFac from "../assets/The Dream Factory.png";
-import sprout from "../assets/Sprout.png";
-import spell from "../assets/spell.png";
-import tekha from "../assets/ATAS-TEKHA Album Cover.png";
-import claws from "../assets/clawsandorder.png";
-import cosmic from "../assets/cosmic.png";
-import rots from "../assets/ROTS Album Cover.png";
 import SingleCreditBullet from "../components/SingleCreditBullet";
-import ARENA_CRUNCH from "../assets/covers/ARNC-Album-Cover.jpg";
+import { imageUrl } from "../media";
+
+const bard = imageUrl("assets/Posters/A Bard's Tale Norse");
+const moonstruck = imageUrl("assets/Posters/Moonstruck");
+const paris = imageUrl("assets/Posters/A Paris Proposal");
+const allistair = imageUrl("assets/Posters/Alistair");
+const marvel = imageUrl("assets/Posters/Avengers Campus");
+const ceiba = imageUrl("assets/Posters/Ceiba Y Sus Raíces Taínas");
+const ridley = imageUrl("assets/Posters/Ridley Jones");
+const stalling = imageUrl("assets/Posters/Stalling");
+const interfac = imageUrl("assets/Posters/Through the Interface");
+const dreamFac = imageUrl("assets/The Dream Factory");
+const sprout = imageUrl("assets/Sprout");
+const spell = imageUrl("assets/spell");
+const tekha = imageUrl("assets/ATAS-TEKHA Album Cover");
+const claws = imageUrl("assets/clawsandorder");
+const cosmic = imageUrl("assets/cosmic");
+const rots = imageUrl("assets/ROTS Album Cover");
+const ARENA_CRUNCH = imageUrl("assets/covers/ARNC-Album-Cover");
 
 function Credits() {
   return (

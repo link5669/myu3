@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/TMSMS-Album-FULL.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/TMSMS-Album-FULL");
 
 function MoonStoleMyStripes() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,15 +22,15 @@ function MoonStoleMyStripes() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/z6ck5xfhdod5ke1sqogys/APdtQNl6zVWIV4hJr9fj6og/TMSMS%20T01v1%20M01%20Storybook%20Jungle.wav?rlkey=o0g3wdqkalv8f42h3zsr50z0k&e=1&dl=0";
+    audioUrl("TMSMS T01v1 M01 Storybook Jungle.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/z6ck5xfhdod5ke1sqogys/AGFhdeA1KMquzdLfnqgW478/TMSMS%20T02v1%20M02%20The%20Leporidian%20Scheme.wav?rlkey=o0g3wdqkalv8f42h3zsr50z0k&e=1&dl=0";
+    audioUrl("TMSMS T02v1 M02 The Leporidian Scheme.mp3");
   const track3 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/z6ck5xfhdod5ke1sqogys/AGJoPyuZ7T94d6Z1mgFAUKI/TMSMS%20T03v1%20M03%20Run%20Tiger%20Run%21.wav?rlkey=o0g3wdqkalv8f42h3zsr50z0k&e=1&dl=0";
+    audioUrl("TMSMS T03v1 M03 Run Tiger Run!.mp3");
   const track4 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/z6ck5xfhdod5ke1sqogys/AB2lUCqrB_oLQRZ-nm8t-FE/TMSMS%20T04v1%20M04%20Moon%20Palace%20%3A%20Rabbit%27s%20Lament.wav?rlkey=o0g3wdqkalv8f42h3zsr50z0k&e=1&dl=0";
+    audioUrl("TMSMS T04v1 M04 Moon Palace - Rabbit's Lament.mp3");
   const track5 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/z6ck5xfhdod5ke1sqogys/AIytEufvi1BX1jp8U5Rx3jo/TMSMS%20T05v1%20M05%20A%20Storybook%20Reprise.wav?rlkey=o0g3wdqkalv8f42h3zsr50z0k&e=1&dl=0";
+    audioUrl("TMSMS T05v1 M05 A Storybook Reprise.mp3");
   const trackInfo = [
     {
       title: "Storybook Jungle",

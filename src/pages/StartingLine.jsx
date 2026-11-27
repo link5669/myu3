@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/START-Album-Cover-Credit.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/START-Album-Cover-Credit");
 
 function StartingLine() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,9 +22,9 @@ function StartingLine() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/11q996bcho6lp95zd3m26/AGBh9vlR5FYalqBLhCMrNZc/START%20T01v1-M01%20Naina's%20Dream.wav?rlkey=zde0uiywptv10ci8zfh5hn6au&e=1&dl=0";
+    audioUrl("START T01v1-M01 Naina's Dream.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/11q996bcho6lp95zd3m26/AGl4ianf14MirAmkLN3dop8/START%20T02v1-M02%20Finish%20Line.wav?rlkey=zde0uiywptv10ci8zfh5hn6au&e=1&dl=0";
+    audioUrl("START T02v1-M02 Finish Line.mp3");
   const trackInfo = [
     {
       title: "Naina's Dream",

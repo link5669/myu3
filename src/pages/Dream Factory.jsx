@@ -9,8 +9,10 @@ import { useEffect, useState } from "react";
 import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
-import dreamFactoryCover from "../assets/DreamFactory/TDF Album Cover.png";
 import TrackList from "../components/TrackList";
+import { imageUrl, audioUrl } from "../media";
+
+const dreamFactoryCover = imageUrl("assets/DreamFactory/TDF Album Cover");
 
 function DreamFactory() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -18,8 +20,8 @@ function DreamFactory() {
   const [youTubeMouseOver, setYouTubeMouseOver] = useState(false);
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
-  const track1 = "https://www.dl.dropboxusercontent.com/scl/fo/1k6jw13be06x36nyz73vf/APGBPcOmqpr8OEEVTRFONrs/TDF%20T01v1%20M01%20The%20Dream%20Factory.wav?rlkey=fw1glttmeft9x7jeaow3ngys5&dl=0"
-  const track2 = "https://www.dl.dropboxusercontent.com/scl/fo/1k6jw13be06x36nyz73vf/APWJxoRDoNtHmxqx0NjJa_M/TDF%20T02v1%20M02%20The%20First%20Step%20of%20Every%20Journey.wav?rlkey=fw1glttmeft9x7jeaow3ngys5&dl=0"
+  const track1 = audioUrl("TDF T01v1 M01 The Dream Factory.mp3")
+  const track2 = audioUrl("TDF T02v1 M02 The First Step of Every Journey.mp3")
 
   const trackInfo = [
     {

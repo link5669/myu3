@@ -4,34 +4,36 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/esm/Col";
 import MarcNavbar from "../components/Navbar";
 import MarcFooter from "../components/Footer";
-import alistair from "../assets/BXR+Album+Cover.jpg";
 import "react-h5-audio-player/lib/styles.css";
 import TrackList from "../components/TrackList";
 import { useEffect, useState } from "react";
 import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
+import { imageUrl, audioUrl } from "../media";
+
+const alistair = imageUrl("assets/BXR+Album+Cover");
 
 function Alistair() {
     const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
     const [appleMouseOver, setAppleMouseOver] = useState(false);
     const [youTubeMouseOver, setYouTubeMouseOver] = useState(false);
     const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
-    let track1 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AEXJ--QH1Qtwx9V6Gkz2KDk/BXR%20T01v1%20M20v2%20Family.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track2 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/ALLxGGVZ_oH4ZXBa8L_wRHE/BXR%20T02v1%20M21v2%20A%20Tragic%20Story.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track3 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AHYBlt03HrV-7KVegMDZZKE/BXR%20T03v1%20M22v5%20Lily.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track4 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/ANgmT6omlBfez6PKw4W372s/BXR%20T04v1%20M01v2%20Awake.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track5 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/ANJP0nuenHKRa_nTvO90e3c/BXR%20T05v1%20M02v2%20Into%20the%20Void%20Again.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track6 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AP2V_zd2xkKB10fOL8FbA7k/BXR%20T06v1%20M04v1%20Resurfacing.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track7 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AFNqhG_KsqCzS5YMXJ7iqz0/BXR%20T07v1%20M06v1%20Alistair%20the%20Rabbit.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track8 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AMlB7iVRGsx5YP-6JeAnUaA/BXR%20T08v1%20M07Bv1%20Portal%20to%20Sinister%20Depths.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track9 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AHZVMC-k0B9cyMbppAmjxjg/BXR%20T09v1%20M10Av1%20Promise%20I%20Won%27t%20Hurt%20You.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track10 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/ACb1mnCvvixr7KQ_GsKan_o/BXR%20T10v1%20M09Bv1%20Don%27t%20Let%20Me%20Go.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track11 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/ALlHmIETrgU8oyc7hlxxVf0/BXR%20T11v1%20M13Bv1%20I%27m%20Dead.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track12 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AEf_HpviOGbvZyJ4WT4ZM38/BXR%20T12v1%20M10Bv1%20Already%20Gone.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track13 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AH9B0F6kSMxZ9RuTV2dnh5I/BXR%20T13v1%20M15v2%20The%20Dark%20Forest.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track14 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/AMBLb_g53HQ1pmmHd3AMTh8/BXR%20T14v1%20M16v1%20The%20Fog.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
-    let track15 = "https://www.dl.dropboxusercontent.com/scl/fo/0rv2cxqy3uv4uop56wskd/ALyvRTpUZSsDsWWPuRCKiio/BXR%20T15v1%20M00v2%20Suite.wav?rlkey=hgeopvoviysj1aie3xblt6qi8&dl=0"
+    let track1 = audioUrl("BXR T01v1 M20v2 Family.mp3")
+    let track2 = audioUrl("BXR T02v1 M21v2 A Tragic Story.mp3")
+    let track3 = audioUrl("BXR T03v1 M22v5 Lily.mp3")
+    let track4 = audioUrl("BXR T04v1 M01v2 Awake.mp3")
+    let track5 = audioUrl("BXR T05v1 M02v2 Into the Void Again.mp3")
+    let track6 = audioUrl("BXR T06v1 M04v1 Resurfacing.mp3")
+    let track7 = audioUrl("BXR T07v1 M06v1 Alistair the Rabbit.mp3")
+    let track8 = audioUrl("BXR T08v1 M07Bv1 Portal to Sinister Depths.mp3")
+    let track9 = audioUrl("BXR T09v1 M10Av1 Promise I Won't Hurt You.mp3")
+    let track10 = audioUrl("BXR T10v1 M09Bv1 Don't Let Me Go.mp3")
+    let track11 = audioUrl("BXR T11v1 M13Bv1 I'm Dead.mp3")
+    let track12 = audioUrl("BXR T12v1 M10Bv1 Already Gone.mp3")
+    let track13 = audioUrl("BXR T13v1 M15v2 The Dark Forest.mp3")
+    let track14 = audioUrl("BXR T14v1 M16v1 The Fog.mp3")
+    let track15 = audioUrl("BXR T15v1 M00v2 Suite.mp3")
 
     const trackInfo = [
         {

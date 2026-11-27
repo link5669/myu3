@@ -1,0 +1,11 @@
+rules_version = '2';
+
+// All media is served through the Express backend (server/), which uses the Admin SDK
+// and is not subject to these rules. Direct client access is denied entirely.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

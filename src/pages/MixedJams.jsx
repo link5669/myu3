@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/BTND-Album-Cover.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/BTND-Album-Cover");
 
 function MixedJams() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,10 +22,10 @@ function MixedJams() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/vr6dpzwpn6bipk2hals48/ANp9RV9DyjAoCRJlTm75aRI/Soundtrack%20(Audio)/Track%20%231%20-%20%22Busy%20Hour%22.wav?rlkey=gfxraq20oorf9szpvey5r3zgo&e=1&dl=0";
-const track2 = "https://www.dl.dropboxusercontent.com/scl/fo/vr6dpzwpn6bipk2hals48/AOSII1SkjS1mjwHvNtNqRE8/Soundtrack%20(Audio)/Track%20%232%20-%20%22Indigo%20Nights%22.wav?rlkey=gfxraq20oorf9szpvey5r3zgo&e=1&dl=0"
-const track3 = "https://www.dl.dropboxusercontent.com/scl/fo/vr6dpzwpn6bipk2hals48/APUAId4D0KMbWVo-skOaKoQ/Soundtrack%20(Audio)/Track%20%233%20-%20%22Somehow%20Always%22.wav?rlkey=gfxraq20oorf9szpvey5r3zgo&e=1&dl=0"
-const track4 = "https://www.dl.dropboxusercontent.com/scl/fo/vr6dpzwpn6bipk2hals48/AHrbP5NSNI0cBoPxjAb248U/Soundtrack%20(Audio)/Track%20%234%20-%20%22Fast%20n'%20Easy%22.wav?rlkey=gfxraq20oorf9szpvey5r3zgo&e=1&dl=0"
+    audioUrl("Track #1 - \"Busy Hour\".mp3");
+const track2 = audioUrl("Track #2 - \"Indigo Nights\".mp3")
+const track3 = audioUrl("Track #3 - \"Somehow Always\".mp3")
+const track4 = audioUrl("Track #4 - \"Fast n' Easy\".mp3")
 const trackInfo = [
     {
       title: "Busy Hour",

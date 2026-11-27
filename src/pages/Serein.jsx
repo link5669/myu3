@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/SRN_OSTAlbum_Export.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/SRN_OSTAlbum_Export");
 
 function Serein() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,9 +22,9 @@ function Serein() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/xyl7xtusmnwjk34rf13cp/AFd69mQ_ZredrEa7pvSu0ec/SRIN%20T01v1-M01%20Akemi.wav?rlkey=efjip56x8c9v5bklby752l21d&e=1&dl=0";
+    audioUrl("SRIN T01v1-M01 Akemi.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/xyl7xtusmnwjk34rf13cp/AMOpMFQm6oqrcyl9mw2uyHc/SRIN%20T02v1-M02%20Ojii.wav?rlkey=efjip56x8c9v5bklby752l21d&e=1&dl=0";
+    audioUrl("SRIN T02v1-M02 Ojii.mp3");
   const trackInfo = [
     {
       title: "Akemi",

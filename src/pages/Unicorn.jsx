@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/TMUT-Album-Cover-Credit.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/TMUT-Album-Cover-Credit");
 
 const Unicorn = () => {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,10 +22,10 @@ const Unicorn = () => {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/wcyyxqo9nbx6is6wh2r5y/AGYVgZyBLmeWQpjTGqThrfo/TMUT%20T01v1-M03%20Green%20vs.%20Black.wav?rlkey=cz5l0gboc787s5y8ia8pvqjzc&e=1&dl=0";
-const track2 = "https://www.dl.dropboxusercontent.com/scl/fo/wcyyxqo9nbx6is6wh2r5y/AINzJB-31HbXwJ9FpoUeQ94/TMUT%20T02v1-M01%20Giant%20Robot%20Arrival.wav?rlkey=cz5l0gboc787s5y8ia8pvqjzc&e=1&dl=0"
-const track3 = "https://www.dl.dropboxusercontent.com/scl/fo/wcyyxqo9nbx6is6wh2r5y/ABjnrfcJpl3rehbuEKFmaug/TMUT%20T03v1-M02%20Round%201...Fight!.wav?rlkey=cz5l0gboc787s5y8ia8pvqjzc&e=1&dl=0"
-const track4 = "https://www.dl.dropboxusercontent.com/scl/fo/wcyyxqo9nbx6is6wh2r5y/ALYHlctknksqPCisY9FMX1Q/TMUT%20T04v1-M04%20Green%20vs.%20Black%20(End%20Credits).wav?rlkey=cz5l0gboc787s5y8ia8pvqjzc&e=1&dl=0"
+    audioUrl("TMUT T01v1-M03 Green vs. Black.mp3");
+const track2 = audioUrl("TMUT T02v1-M01 Giant Robot Arrival.mp3")
+const track3 = audioUrl("TMUT T03v1-M02 Round 1...Fight!.mp3")
+const track4 = audioUrl("TMUT T04v1-M04 Green vs. Black (End Credits).mp3")
 const trackInfo = [
     {
       title: "Green vs. Black",

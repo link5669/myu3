@@ -10,7 +10,9 @@ import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
-import cover from "../assets/covers/PDDL-Album-Cover-Credit.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const cover = imageUrl("assets/covers/PDDL-Album-Cover-Credit");
 
 function Puddle() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -19,11 +21,11 @@ function Puddle() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/7ux9oi2h094kwwp8heg54/AE4DDfb8NatMupJD_jUodzM/PDDL%20T01v1-M01%20Meowning%20Routine.wav?rlkey=c6sh6gtchz60ucqyjimbgc4cs&e=1&dl=0";
+    audioUrl("PDDL T01v1-M01 Meowning Routine.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/7ux9oi2h094kwwp8heg54/AFsZaXeSufUYy8El6JPQYWs/PDDL%20T02v1-M02%20Kitty%20Conundrum.wav?rlkey=c6sh6gtchz60ucqyjimbgc4cs&e=1&dl=0";
+    audioUrl("PDDL T02v1-M02 Kitty Conundrum.mp3");
   const track3 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/7ux9oi2h094kwwp8heg54/AIikV1FsR0s-XTO0Q3u4bjU/PDDL%20T03v1-M03%20Mac%20n'%20Puddle.wav?rlkey=c6sh6gtchz60ucqyjimbgc4cs&e=1&dl=0";
+    audioUrl("PDDL T03v1-M03 Mac n' Puddle.mp3");
 
   const trackInfo = [
     {

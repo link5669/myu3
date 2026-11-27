@@ -10,7 +10,9 @@ import NewAudioPlayer from "../components/AudioPlayer";
 import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_wht_sm_073120.svg";
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
-import cover from "../assets/covers/SHSG-Album-Cover.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const cover = imageUrl("assets/covers/SHSG-Album-Cover");
 
 function Shuriken() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -19,11 +21,11 @@ function Shuriken() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/cb3cahojad53uod1020vc/ALiaZHyxoyujBWcdovbsEfs/SHSG%20T01v1%20Temple%20Battle.wav?rlkey=y0hkg293pknurc2xzyw0uywdz&e=1&dl=0";
+    audioUrl("SHSG T01v1 Temple Battle.mp3");
   const track2 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/cb3cahojad53uod1020vc/AHLGNmsGBfA9XMrOE_i-Iqs/SHSG%20T02v1%20Shadow%20Realm.wav?rlkey=y0hkg293pknurc2xzyw0uywdz&e=1&dl=0";
+    audioUrl("SHSG T02v1 Shadow Realm.mp3");
   const track3 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/cb3cahojad53uod1020vc/AIpwrQeiE5OlQzeCFEaCLjs/SHSG%20T03v1%20Overworld.wav?rlkey=y0hkg293pknurc2xzyw0uywdz&e=1&dl=0";
+    audioUrl("SHSG T03v1 Overworld.mp3");
 
   const trackInfo = [
     {

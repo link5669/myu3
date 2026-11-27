@@ -11,7 +11,9 @@ import applemusic from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_Blackand
 import applemusiccolor from "../assets/Apple Music_Icon_2020/AppleMusic_Icon_BlackandWhite/SVG/Small/Apple_Music_Icon_blk_sm_073120.svg";
 import TrackList from "../components/TrackList";
 import { useCallback } from "react";
-import albumCover from "../assets/covers/BWBL-Album-Cover.jpg";
+import { imageUrl, audioUrl } from "../media";
+
+const albumCover = imageUrl("assets/covers/BWBL-Album-Cover");
 
 function BroadwayBlues() {
   const [spotifyMouseOver, setSpotifyMouseOver] = useState(false);
@@ -20,7 +22,7 @@ function BroadwayBlues() {
   const [soundcloudMouseOver, setSoundcloudMouseOver] = useState(false);
 
   const track1 =
-    "https://www.dl.dropboxusercontent.com/scl/fo/af00slpcm8a9zr4s9xr54/AGgSOnGd2hMB3VgCCx8g398/BWBL%20T01v1%20S01%20Like%20It's%20A%20Dream.wav?rlkey=nomu4ju8ukm4q824xvkkmyfez&e=1&dl=0";
+    audioUrl("BWBL T01v1 S01 Like It's A Dream.mp3");
 
   const trackInfo = [
     {

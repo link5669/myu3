@@ -3,6 +3,7 @@ import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import MarcNavbar from "../components/Navbar";
 import MarcFooter from "../components/Footer";
+import { imageUrl } from "../media";
 
 function About() {
   return (
@@ -15,7 +16,7 @@ function About() {
           <Row>
             <div className="textbox">
               <img
-                src={require("../back.jpg")}
+                src={imageUrl("back")}
                 align="right"
                 className="aboutPhoto"
                 style={{ width: "50vw", float: "right", padding: "30px", paddingTop: "0px" }}
