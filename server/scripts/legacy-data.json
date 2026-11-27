@@ -1,0 +1,3823 @@
+{
+  "albums": [
+    {
+      "slug": "the-moon-stole-my-stripes",
+      "title": "The Moon Stole My Stripes",
+      "subtitle": "Short Film / Animated Film",
+      "cover": {
+        "object": "images/assets/covers/TMSMS-Album-FULL.webp"
+      },
+      "tracks": [
+        {
+          "title": "Storybook Jungle",
+          "length": "1:25",
+          "audio": {
+            "object": "audio/TMSMS T01v1 M01 Storybook Jungle.mp3"
+          }
+        },
+        {
+          "title": "The Leporidian Scheme",
+          "length": "0:53",
+          "audio": {
+            "object": "audio/TMSMS T02v1 M02 The Leporidian Scheme.mp3"
+          }
+        },
+        {
+          "title": "Run Tiger Run!",
+          "length": "0:52",
+          "audio": {
+            "object": "audio/TMSMS T03v1 M03 Run Tiger Run!.mp3"
+          }
+        },
+        {
+          "title": "Moon Palace : Rabbit's Lament",
+          "length": "1:00",
+          "audio": {
+            "object": "audio/TMSMS T04v1 M04 Moon Palace - Rabbit's Lament.mp3"
+          }
+        },
+        {
+          "title": "A Storybook Reprise",
+          "length": "1:28",
+          "audio": {
+            "object": "audio/TMSMS T05v1 M05 A Storybook Reprise.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZnIp8dHiUJs&list=PLVIw1O-3oSJs"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/the-moon-stole-my-stripes"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Strings Performed by",
+          "name": "Budapest Scoring Orchestra"
+        },
+        {
+          "role": "",
+          "name": "Rottenbiller Studio, Budapest, Hungary"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Orchestra Contracted by",
+          "name": "Bálint Sapszon"
+        },
+        {
+          "role": "Conductor:",
+          "name": "Péter Illényi"
+        },
+        {
+          "role": "Orchestra Coordinator:",
+          "name": "Bertalan Veér"
+        },
+        {
+          "role": "Recording Engineer:",
+          "name": "Viktor Szabó"
+        },
+        {
+          "role": "Assistant to Engineer:",
+          "name": "Botond Buczkó"
+        },
+        {
+          "role": "Librarian:",
+          "name": "Ágnes Sapszon"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Featuring on Woodwinds",
+          "name": "Kristin Naigus"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Score Preparation and String Arrangement by",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Synth Programmer:",
+          "name": "Miguel Meneses"
+        },
+        {
+          "role": "Scoring Assistant to Composer:",
+          "name": "Sofia Stafford"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Manager:",
+          "name": "Ananta Arora"
+        },
+        {
+          "role": "Music Production Assistants:",
+          "name": "Grace Pehrman, Neil Small, and Quinne Houck"
+        }
+      ],
+      "synopsis": "When a tiger’s stripes are stolen by the moon rabbit, she must go up to the sky to get them back!\n\nCreated by Sarah Buckley.",
+      "extraSections": [],
+      "gridTitle": "The Moon Stole My Stripes",
+      "pageCover": {
+        "object": "images/assets/covers/TMSMS-Album-FULL.webp"
+      },
+      "preview": {
+        "object": "audio/TMSMS-T03v1-M03-Run-Tiger-Run.mp3"
+      },
+      "order": 0,
+      "hasPage": true
+    },
+    {
+      "slug": "roger-williams",
+      "title": "Roger Williams",
+      "subtitle": "Video Game",
+      "cover": {
+        "object": "images/assets/covers/RRWW_Album.webp"
+      },
+      "tracks": [
+        {
+          "title": "The Rock",
+          "length": "1:52",
+          "audio": {
+            "object": "audio/RRWW T01v1 The Rock.mp3"
+          }
+        },
+        {
+          "title": "Jazz Lounge",
+          "length": "1:46",
+          "audio": {
+            "object": "audio/RRWW T02v1 Jazz Lounge.mp3"
+          }
+        },
+        {
+          "title": "The Boneless",
+          "length": "1:50",
+          "audio": {
+            "object": "audio/RRWW T03v1 The Boneless.mp3"
+          }
+        },
+        {
+          "title": "Ice Cube",
+          "length": "1:42",
+          "audio": {
+            "object": "audio/RRWW T04v1 Ice Cube.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=rRhupf1pa-I&list=PLJHwBIRSKgNM"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/roger-williams"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu and Julian Cabrera"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        }
+      ],
+      "synopsis": "",
+      "extraSections": [],
+      "gridTitle": "Roger Williams",
+      "pageCover": {
+        "object": "images/assets/covers/RRWW_Album.webp"
+      },
+      "preview": {
+        "object": "audio/RRWW-Preview.mp3"
+      },
+      "order": 1,
+      "hasPage": true
+    },
+    {
+      "slug": "reach",
+      "title": "Reach",
+      "subtitle": "Short Film / Animated Film",
+      "cover": {
+        "object": "images/assets/covers/REACH-Cover-Credits.webp"
+      },
+      "tracks": [
+        {
+          "title": "Big Purple Squishy Kaiju",
+          "length": "0:54",
+          "audio": {
+            "object": "audio/REACH T01v1-M01-02 Big Purple Squishy Kaiju.mp3"
+          }
+        },
+        {
+          "title": "The Claws of Death!",
+          "length": "1:26",
+          "audio": {
+            "object": "audio/REACH T02v1-M03-04 The Claws of Death!.mp3"
+          }
+        },
+        {
+          "title": "Play Again",
+          "length": "0:29",
+          "audio": {
+            "object": "audio/REACH T03v1-M05 Play Again.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/reach-original-soundtrack"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu and Julian Cabrera"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        }
+      ],
+      "synopsis": "Two sisters embark on a dangerous escape from the grasp of a tentacle monster!\n\nCreated by Zhenqi \"Betty\" Liu and Hyekyung \"Hannah\" Kim.",
+      "extraSections": [],
+      "gridTitle": "Reach",
+      "pageCover": {
+        "object": "images/assets/covers/REACH-Cover-Credits.webp"
+      },
+      "preview": {
+        "object": "audio/REACH-Preview.mp3"
+      },
+      "order": 2,
+      "hasPage": true
+    },
+    {
+      "slug": "serein",
+      "title": "Serein",
+      "subtitle": "Short Film / Animated Film",
+      "cover": {
+        "object": "images/assets/covers/SRN_OSTAlbum_Export.webp"
+      },
+      "tracks": [
+        {
+          "title": "Akemi",
+          "length": "0:45",
+          "audio": {
+            "object": "audio/SRIN T01v1-M01 Akemi.mp3"
+          }
+        },
+        {
+          "title": "Ojii",
+          "length": "1:30",
+          "audio": {
+            "object": "audio/SRIN T02v1-M02 Ojii.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/serein-original-soundtrack-single/6799553336"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=GPfoIrEdbnY&list=PLCy1VcPgXDs0&index=1"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/serein"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/75JRz0eDOPiw8ajBWItF6K"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        },
+        {
+          "role": "Studio Assistant:",
+          "name": "Neil Small"
+        }
+      ],
+      "synopsis": "serein \\sə-ˈran\\: rain falling from a clear sky after sunset.\n\nCreated by Addison Fujimoto.",
+      "extraSections": [],
+      "gridTitle": "Serein",
+      "pageCover": {
+        "object": "images/assets/covers/SRN_OSTAlbum_Export.webp"
+      },
+      "preview": {
+        "object": "audio/SRIN-Preview.mp3"
+      },
+      "order": 3,
+      "hasPage": true
+    },
+    {
+      "slug": "starting-line",
+      "title": "Starting Line",
+      "subtitle": "Short Film / Animated Film",
+      "cover": {
+        "object": "images/assets/covers/START-Album-Cover-Credit.webp"
+      },
+      "tracks": [
+        {
+          "title": "Naina's Dream",
+          "length": "1:13",
+          "audio": {
+            "object": "audio/START T01v1-M01 Naina's Dream.mp3"
+          }
+        },
+        {
+          "title": "Finish Line",
+          "length": "1:20",
+          "audio": {
+            "object": "audio/START T02v1-M02 Finish Line.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=vs_t4cGXBNs&list=PLWLXJaKFBj4LnNeAztmjz8_bWt8kqGG95"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/starting-line-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/3VjSVSB7SvlVsCAlK9Q2q6?si=35zoZBN3SUG9ATddbNIYJw"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Sound Supervisor:",
+          "name": "Marc Yu"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Julian Cabrera"
+        },
+        {
+          "role": "Re-Recording Mixer:",
+          "name": "Julian Cabrera"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        }
+      ],
+      "synopsis": "A girl dreams of being a racecar driver, though she encounters speed bumps along the way.\n\nCreated by Nidhi Sharma.",
+      "extraSections": [],
+      "gridTitle": "Starting Line",
+      "pageCover": {
+        "object": "images/assets/covers/START-Album-Cover-Credit.webp"
+      },
+      "preview": {
+        "object": "audio/START-Preview.mp3"
+      },
+      "order": 4,
+      "hasPage": true
+    },
+    {
+      "slug": "upstream",
+      "title": "Upstream",
+      "subtitle": "Short Film / Animated Film",
+      "cover": {
+        "object": "images/assets/upstream_69.webp"
+      },
+      "tracks": [
+        {
+          "title": "Swimming Upstream",
+          "length": "0:29",
+          "audio": {
+            "url": "https://www.dl.dropboxusercontent.com/scl/fo/frznaseu8nutxt2vr47ik/AJNXJgJWOjgLylGIepXZixw/UPST%20T01v1-M01%20Swimming%20Upstream.wav?rlkey=4k1sg2rig9gxszjlhxxnbxvyy&e=1&dl=0"
+          }
+        },
+        {
+          "title": "The Nightmare Sequence",
+          "length": "1:21",
+          "audio": {
+            "url": "https://www.dl.dropboxusercontent.com/scl/fo/frznaseu8nutxt2vr47ik/AHNpGhCDhoEFiyUDv-Qej7c/UPST%20T02v1-M02%20The%20Nightmare%20Sequence.wav?rlkey=4k1sg2rig9gxszjlhxxnbxvyy&e=1&dl=0"
+          }
+        },
+        {
+          "title": "Fish Food (For Thought)",
+          "length": "1:25",
+          "audio": {
+            "url": "https://www.dl.dropboxusercontent.com/scl/fo/frznaseu8nutxt2vr47ik/ABRIjTTxDch-k9ythmXZAkI/UPST%20T03v1-M03-4%20Fish%20Food%20(For%20Thought)%20%3A%20End%20Credits.wav?rlkey=4k1sg2rig9gxszjlhxxnbxvyy&e=1&dl=0"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/upstream-original-soundtrack-single/1832403300"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=9JAAv8yPvZg&list=PLWLXJaKFBj4IM_0LqmRUtX7gJV0yNo091&index=1"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/upstream-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/38xe7m2q8eHvEIzqa8L9Um?si=ogfKHvhETOqEOy5NIbXe3g"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Sound Supervisor:",
+          "name": "Marc Yu"
+        },
+        {
+          "role": "Music Editor:",
+          "name": "Neil Small"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Julian Cabrera"
+        },
+        {
+          "role": "VO Mixer & Editor:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "VO Recording Engineer:",
+          "name": "Jennifer Wang"
+        },
+        {
+          "role": "VO Assistant Engineer:",
+          "name": "Ethan Tan"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        },
+        {
+          "role": "Studio Assistant:",
+          "name": "Angelica Ramos and Neil Small"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Erhu:",
+          "name": "William Xu"
+        },
+        {
+          "role": "Hulusi / Xiao:",
+          "name": "Collin Valentine"
+        },
+        {
+          "role": "Bass:",
+          "name": "Haohan Wu"
+        },
+        {
+          "role": "Drums:",
+          "name": "Brady Thomas"
+        }
+      ],
+      "synopsis": "\"We've been at this job for so long, it's sometimes hard to just slow down and take it all in.\"\n\nCreated by Kimmy Ma and Phoebe Lam.",
+      "extraSections": [],
+      "gridTitle": "Upstream",
+      "pageCover": {
+        "object": "images/assets/upstream_69.webp"
+      },
+      "preview": {
+        "url": "https://www.dl.dropboxusercontent.com/scl/fi/cdf736k51yaoadk9yn7di/UPST-Preview.wav?rlkey=t83j6d454djnai9g29xhvo6h8&dl=0"
+      },
+      "order": 5,
+      "hasPage": true
+    },
+    {
+      "slug": "unicorn",
+      "title": "The Magical Unicorn Tales",
+      "subtitle": "Short Film / Animated Comedy",
+      "cover": {
+        "object": "images/assets/covers/TMUT-Album-Cover-Credit.webp"
+      },
+      "tracks": [
+        {
+          "title": "Green vs. Black",
+          "length": "1:16",
+          "audio": {
+            "object": "audio/TMUT T01v1-M03 Green vs. Black.mp3"
+          }
+        },
+        {
+          "title": "Giant Robot Arrival",
+          "length": "1:13",
+          "audio": {
+            "object": "audio/TMUT T02v1-M01 Giant Robot Arrival.mp3"
+          }
+        },
+        {
+          "title": "Round 1... Fight!",
+          "length": "0:54",
+          "audio": {
+            "object": "audio/TMUT T03v1-M02 Round 1...Fight!.mp3"
+          }
+        },
+        {
+          "title": "Green vs. Black (End Credits)",
+          "length": "0:37",
+          "audio": {
+            "object": "audio/TMUT T04v1-M04 Green vs. Black (End Credits).mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/the-magical-unicorn-tales-original-soundtrack-feat/1829404430"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=U6Lila83h1k&list=PLWLXJaKFBj4I_9QWK9wxk0na8WOlIezlS"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/the-magical-unicorn-tales-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/3j4kxBv5eYUTmBNqbIohHv?si=MGmoEmteQv2i6o2hWp6FDA"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu and Max Jaime"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Guitarist:",
+          "name": "Ananta Arora"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Sound Supervisor:",
+          "name": "Marc Yu"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Caleb Skelly"
+        },
+        {
+          "role": "Re-Recording Mixer:",
+          "name": "Caleb Skelly"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        },
+        {
+          "role": "Studio Assistant:",
+          "name": "Neil Small"
+        }
+      ],
+      "synopsis": "In The Magical Unicorn Tales, two giant robots (Green and Black) fight in an epic clash over who will get to purchase a little green monster for $9.99 plus tax.\n\nCreated by Tianhao \"Tyler\" Zhou.",
+      "extraSections": [],
+      "gridTitle": "The Magical Unicorn Tales",
+      "pageCover": {
+        "object": "images/assets/covers/TMUT-Album-Cover-Credit.webp"
+      },
+      "preview": {
+        "object": "audio/TMUT-Preview.mp3"
+      },
+      "order": 6,
+      "hasPage": true
+    },
+    {
+      "slug": "survivors",
+      "title": "Survivors",
+      "subtitle": "Short Film / Animated Adventure",
+      "cover": {
+        "object": "images/assets/covers/SRVR-Album-Credits.webp"
+      },
+      "tracks": [
+        {
+          "title": "Don't Play With Knives",
+          "length": "0:31",
+          "audio": {
+            "url": "https://www.dl.dropboxusercontent.com/scl/fo/t2iefh4rxom1uewi3wdmi/AKVKV_H0rPNMgboX4ofGINY/SRVR%20T01v1-M03%20Don't%20Play%20With%20Knives!.wav?rlkey=pqe1n2hf9oor34e8zama4bdzh&e=1&dl=0"
+          }
+        },
+        {
+          "title": "Spit! Blegh!",
+          "length": "1:12",
+          "audio": {
+            "url": "https://www.dl.dropboxusercontent.com/scl/fo/t2iefh4rxom1uewi3wdmi/AIRIcnXLjUZiMAVBAsyJ61o/SRVR%20T02v1-M01%20Spit!%20Blegh!.wav?rlkey=pqe1n2hf9oor34e8zama4bdzh&e=1&dl=0"
+          }
+        },
+        {
+          "title": "Puppyshark, Attack!!!",
+          "length": "1:39",
+          "audio": {
+            "url": "https://www.dl.dropboxusercontent.com/scl/fo/t2iefh4rxom1uewi3wdmi/AD3Q970a29kyoyiqyzejOhE/SRVR%20T03v1-M02%20Puppyshark%2C%20Attack!!!.wav?rlkey=pqe1n2hf9oor34e8zama4bdzh&e=1&dl=0"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/survivors-original-soundtrack-single/1824836152"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=yQcf23eFpcA&list=PLWLXJaKFBj4LcfUN6lHt3VQM6XRgz6Out&index=1"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/survivors-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/68KSSZTtzcGdmQ27GoAdz4?utm_campaign=website&utm_medium=Email+&utm_source=SendGrid"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu and Michelle Lai"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        }
+      ],
+      "synopsis": "In an apocalyptic wasteland, a girl is tasked with hunting monster hybrid animals...including a puppyshark?\n\nCreated by Maru Pilla.",
+      "extraSections": [],
+      "gridTitle": "Survivors",
+      "pageCover": {
+        "object": "images/assets/covers/SRVR-Album-Credits.webp"
+      },
+      "preview": {
+        "url": "https://www.dl.dropboxusercontent.com/scl/fi/kxfn6479hrnhe69m2kinu/SRVR-T01v1-M03-Don-t-Play-With-Knives.wav?rlkey=3kjarq8okyz8wq9tgmwogbl99&dl=0"
+      },
+      "order": 7,
+      "hasPage": true
+    },
+    {
+      "slug": "puddle",
+      "title": "Puddle",
+      "subtitle": "Short Film / Stop Motion Comedy",
+      "cover": {
+        "object": "images/assets/covers/PDDL-Album-Cover-Credit.webp"
+      },
+      "tracks": [
+        {
+          "title": "Meowning Routine",
+          "length": "1:27",
+          "audio": {
+            "object": "audio/PDDL T01v1-M01 Meowning Routine.mp3"
+          }
+        },
+        {
+          "title": "Kitty Conundrum",
+          "length": "1:10",
+          "audio": {
+            "object": "audio/PDDL T02v1-M02 Kitty Conundrum.mp3"
+          }
+        },
+        {
+          "title": "Mac n' Puddle",
+          "length": "1:25",
+          "audio": {
+            "object": "audio/PDDL T03v1-M03 Mac n' Puddle.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/puddle-original-soundtrack-single/1819272417"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=wHd7N6gj7u4&list=PLWLXJaKFBj4KhRrTbwKKzPgPgoc8f6WjN"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/puddle-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/1lU08OkZD35WFZXi4zpwMy"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "type": "heading",
+          "text": "FEATURING"
+        },
+        {
+          "role": "Banjo:",
+          "name": "G Rockwell"
+        },
+        {
+          "role": "Drums:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Upright Bass:",
+          "name": "Cate Yoder"
+        },
+        {
+          "role": "Alto Sax:",
+          "name": "Sultan Seilkhanov"
+        },
+        {
+          "role": "Tenor Sax:",
+          "name": "Andy Lin (Worpp)"
+        },
+        {
+          "role": "Guitar:",
+          "name": "Keith Du"
+        }
+      ],
+      "synopsis": "When the AC turns off, your typical, totally (para)normal, pantomorphic, and cat-astrophic hijinks ensue.\n\nCreated by Sam Holovacs",
+      "extraSections": [],
+      "gridTitle": "Puddle",
+      "pageCover": {
+        "object": "images/assets/covers/PDDL-Album-Cover-Credit.webp"
+      },
+      "preview": {
+        "object": "audio/PDDL-Preview.mp3"
+      },
+      "order": 8,
+      "hasPage": true
+    },
+    {
+      "slug": "mixed-jams",
+      "title": "Mixed Jams (from Beat Tender)",
+      "subtitle": "EP / Jazz Fusion",
+      "cover": {
+        "object": "images/assets/covers/BTND-Album-Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Busy Hour",
+          "length": "0:42",
+          "audio": {
+            "object": "audio/Track #1 - \"Busy Hour\".mp3"
+          }
+        },
+        {
+          "title": "Indigo Nights",
+          "length": "3:56",
+          "audio": {
+            "object": "audio/Track #2 - \"Indigo Nights\".mp3"
+          }
+        },
+        {
+          "title": "Somehow Always",
+          "length": "6:22",
+          "audio": {
+            "object": "audio/Track #3 - \"Somehow Always\".mp3"
+          }
+        },
+        {
+          "title": "Fast n' Easy",
+          "length": "4:03",
+          "audio": {
+            "object": "audio/Track #4 - \"Fast n' Easy\".mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/mixed-jams-ep/1813788567"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=OTiwIuZGiGY&list=PLWLXJaKFBj4IO7Jv2Pg8NqR7Jbl9IZ5O_&index=1"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/mixed-jams"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/2aupMM9OBMPuO1lwTlvILm?si=omevKpDVQDi8tny0pGwS7Q"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Music by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Recording Engineer:",
+          "name": "Dong Yao Liu"
+        },
+        {
+          "role": "Mixing and Mastering Engineer:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Audio Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "role": "Recorded Live at",
+          "name": "The Record Co."
+        },
+        {
+          "type": "break"
+        },
+        {
+          "type": "heading",
+          "text": "Featuring"
+        },
+        {
+          "role": "Sam Pomanti:",
+          "name": "Keys"
+        },
+        {
+          "role": "Hyein Jeong:",
+          "name": "Keys"
+        },
+        {
+          "role": "Marc Yu:",
+          "name": "Keys"
+        },
+        {
+          "role": "Eddie Tseng:",
+          "name": "Guitar"
+        },
+        {
+          "role": "Keith Du:",
+          "name": "Guitar"
+        },
+        {
+          "role": "Alejandro Espinosa:",
+          "name": "Guitar and Bass"
+        },
+        {
+          "role": "Haohan Wu:",
+          "name": "Bass"
+        },
+        {
+          "role": "Mean Gyeongseo:",
+          "name": "Drums"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "\"Beat Tender\" Created by Charlie Madrigal",
+          "name": ""
+        }
+      ],
+      "synopsis": "",
+      "extraSections": [],
+      "gridTitle": "Mixed Jams (from Beat Tender)",
+      "pageCover": {
+        "object": "images/assets/covers/BTND-Album-Cover.webp"
+      },
+      "preview": {
+        "object": "audio/Day-1-Track-4-Fast-n-Easy.mp3"
+      },
+      "order": 9,
+      "hasPage": true
+    },
+    {
+      "slug": "shuriken-saga",
+      "title": "Shuriken Saga",
+      "subtitle": "Video Game / Japanese Adventure",
+      "cover": {
+        "object": "images/assets/covers/SHSG-Album-Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Temple Battle",
+          "length": "4:01",
+          "audio": {
+            "object": "audio/SHSG T01v1 Temple Battle.mp3"
+          }
+        },
+        {
+          "title": "Shadow Realm",
+          "length": "2:14",
+          "audio": {
+            "object": "audio/SHSG T02v1 Shadow Realm.mp3"
+          }
+        },
+        {
+          "title": "Overworld",
+          "length": "2:14",
+          "audio": {
+            "object": "audio/SHSG T03v1 Overworld.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/shuriken-saga-original-soundtrack-single/1794358320"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=UX-huKSQJ8M&list=PLWLXJaKFBj4KivuAH0oLJjqUmkxBEaN4M&index=1"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/shuriken-saga-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/2QTMb4P0nWPjCj7JSQP3oD?si=AFt5UlucQnGynrQUgORYhw"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Julian Cabrera"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Neil Small"
+        },
+        {
+          "role": "Studio Manager:",
+          "name": "Ananta Arora"
+        }
+      ],
+      "synopsis": "",
+      "extraSections": [],
+      "gridTitle": "Shuriken Saga",
+      "pageCover": {
+        "object": "images/assets/covers/SHSG-Album-Cover.webp"
+      },
+      "preview": {
+        "url": "https://www.dl.dropboxusercontent.com/scl/fi/ieh8cmgjeu7qkyjhtakqw/SHSG-Preview.m4a?rlkey=ks0hneigkoottx0y1jlg1ocr8&dl=0"
+      },
+      "order": 10,
+      "hasPage": true
+    },
+    {
+      "slug": "claws-and-order",
+      "title": "Claws and Order",
+      "subtitle": "Short Film / Fantasy",
+      "cover": {
+        "object": "images/assets/covers/CLA-Album-Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Stealth Checked",
+          "length": "1:19",
+          "audio": {
+            "object": "audio/CLA T01v1 M01-M02 Stealth Checked.mp3"
+          }
+        },
+        {
+          "title": "A Good Day to Pie",
+          "length": "1:26",
+          "audio": {
+            "object": "audio/CLA T02v1 M03-M04 A Good Day To Pie.mp3"
+          }
+        },
+        {
+          "title": "Ye Olde Adventure Quest",
+          "length": "1:07",
+          "audio": {
+            "object": "audio/CLA T03v1 M05-M06 Ye Olde Adventure Quest.mp3"
+          }
+        },
+        {
+          "title": "A Cautionary Tale",
+          "length": "0:48",
+          "audio": {
+            "object": "audio/CLA T04v1 M06B A Cautionary Tale of Claws and Order.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/claws-order-original-soundtrack-ep/1787869457"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Cx2PGwcRw-o&list=PLWLXJaKFBj4LNsEt6b6Ax6XJpLKuxS8AR"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/claws-order-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/3i1xZaNFRuqOEDhaj9KYNF?si=x5uW5ozkRke-Bwd2ybhg0w"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Music Editor:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Score Mixing Engineer:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Mastering Engineer:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Guitar Recording Engineer:",
+          "name": "Dong Yao Liu"
+        },
+        {
+          "role": "Composer Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Vocals:",
+          "name": "Josh Trochet"
+        },
+        {
+          "role": "Vocals:",
+          "name": "Sam Leigh"
+        },
+        {
+          "role": "Woodwinds:",
+          "name": "Collin Vodicka"
+        },
+        {
+          "role": "Alto Saxophone:",
+          "name": "Sultan Seilkhanov"
+        },
+        {
+          "role": "French Horn:",
+          "name": "Christian Cop"
+        },
+        {
+          "role": "Acoustic Guitar:",
+          "name": "Keith Du"
+        },
+        {
+          "role": "Violin:",
+          "name": "Miles Acquaviva"
+        }
+      ],
+      "synopsis": "A raccoon assassin is hired to kill the panda king! With a three day deadline, the raccoon starts sneaking, poisoning, and straight-up hand-to-hand fighting. Alas, the raccoon’s small tricks are no match for the king and his guards.\n\nCreated by Tam Nguyen, Karen Chen, and Skylar Williams",
+      "extraSections": [],
+      "gridTitle": "Claws and Order",
+      "pageCover": {
+        "object": "images/assets/covers/CLA-Album-Cover.webp"
+      },
+      "preview": {
+        "object": "audio/CLA-Preview.m4a"
+      },
+      "order": 11,
+      "hasPage": true
+    },
+    {
+      "slug": "afterlife",
+      "title": "Afterlife",
+      "subtitle": "Short Film / Dark Comedy",
+      "cover": {
+        "object": "images/assets/AFTL Album Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Afterlife Redux",
+          "length": "1:11",
+          "audio": {
+            "object": "audio/AFTL T01v1 M04v4 Afterlife Redux.mp3"
+          }
+        },
+        {
+          "title": "Bad Day? : Bzzt Bzzt!",
+          "length": "1:06",
+          "audio": {
+            "object": "audio/AFTL T02v1 M01v3-M02v1 Bad Day? - Bzzt Bzzt!.mp3"
+          }
+        },
+        {
+          "title": "Badder Day",
+          "length": "1:04",
+          "audio": {
+            "object": "audio/AFTL T03v1 M03v2 Badder Day..mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/afterlife-original-soundtrack-single/1767965233"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZZEqJsX8mTQ&list=PLWLXJaKFBj4I3bJo8ndYrCpAQn5HUJbCI"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/afterlife-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/15lc6nhPqDjjmhwR6X9UHW?si=D03PJYFMTGyxPJQLx7kUZg"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Synth Programmer:",
+          "name": "Austin Burkett"
+        },
+        {
+          "role": "Drum Programmer:",
+          "name": "Brady Thomas"
+        },
+        {
+          "role": "Audio Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Electric Guitar:",
+          "name": "Alejandro Espinosa"
+        },
+        {
+          "role": "Electric Bass:",
+          "name": "Adrián Rincón"
+        }
+      ],
+      "synopsis": "A foul-mouthed human unknowingly meets a foul end when they head to that diner in the sky.\n\nCreated by Ashley Gray",
+      "extraSections": [],
+      "gridTitle": "Afterlife",
+      "pageCover": {
+        "object": "images/assets/AFTL Album Cover.webp"
+      },
+      "preview": {
+        "object": "audio/AFTL-Social-Media-Preview.m4a"
+      },
+      "order": 12,
+      "hasPage": true
+    },
+    {
+      "slug": "resurgence-of-the-storm",
+      "title": "Resurgence of the Storm",
+      "subtitle": "MOBA / Sci-Fi Fantasy",
+      "cover": {
+        "object": "images/assets/ROTS Album Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Ghosts (Delta's Theme)",
+          "length": "2:32",
+          "audio": {
+            "object": "audio/ROTS-DELTA-M01v2-Delta-Emblock-s-Theme.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "youtube",
+          "url": "https://youtu.be/67g59ce1XGM"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/delta-emblocks-theme"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Director:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Principal Composer:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Caleb Skelly"
+        },
+        {
+          "role": "VO Producer:",
+          "name": "Caleb Skelly"
+        },
+        {
+          "role": "Music Editor:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Audio Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Voice of “Delta Emblock”:",
+          "name": "Afaedite (Aaron De Niro)"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Vocals:",
+          "name": "Sam Rindfuss"
+        },
+        {
+          "role": "Flute:",
+          "name": "Gret Price"
+        },
+        {
+          "role": "Violin:",
+          "name": "Miles Acquaviva"
+        },
+        {
+          "role": "Viola:",
+          "name": "Franco Grimoldi Calo"
+        },
+        {
+          "role": "Guitar:",
+          "name": "Eddie Tseng"
+        },
+        {
+          "role": "Guitar:",
+          "name": "Ananta Arora"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "",
+          "name": "Special thanks to zeroLamberg and MindHawk"
+        }
+      ],
+      "synopsis": "",
+      "extraSections": [],
+      "gridTitle": "Resurgence of the Storm",
+      "pageCover": {
+        "object": "images/assets/ROTS Album Cover.webp"
+      },
+      "preview": {
+        "object": "audio/ROTS-DELTA-M01v2-Delta-Emblock-s-Theme.mp3"
+      },
+      "order": 13,
+      "hasPage": true
+    },
+    {
+      "slug": "broadway-blues",
+      "title": "Broadway Blues",
+      "subtitle": "Short Film / Musical",
+      "cover": {
+        "object": "images/assets/BWBL Album Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Like It's a Dream",
+          "length": "1:41",
+          "audio": {
+            "object": "audio/BWBL T01v1 S01 Like It's A Dream.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/like-its-a-dream-feat-hannah-crouse-darius-harper/1774353591?i=1774353597"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLWLXJaKFBj4LjtyTBlC3C0kZ1PlFPdEk5"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/like-its-a-dream-from-broadway-blues"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/track/78mAUcMx1Zq58FUXSjNEG9?si=61648656ca8f4d01"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "\"Like It's A Dream\"",
+          "name": ""
+        },
+        {
+          "role": "Music by",
+          "name": "Marc Yu and Adam Blotner"
+        },
+        {
+          "role": "Lyrics by",
+          "name": "Adam Blotner"
+        },
+        {
+          "role": "Orchestrated by",
+          "name": "Marc Yu"
+        },
+        {
+          "role": "Orchestrated by",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "\"Avery\", voiced by",
+          "name": "Hannah Crouse"
+        },
+        {
+          "role": "\"Cyrus\", voiced by",
+          "name": "Darius Harper"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Score Mixing Engineer:",
+          "name": "Max Jaime"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Musical Director:",
+          "name": "Jack Richman"
+        },
+        {
+          "role": "Lead Recording Engineer:",
+          "name": "Dong Yao Liu"
+        },
+        {
+          "role": "Orchestral Recording Engineer:",
+          "name": "Dong Yao Liu"
+        },
+        {
+          "role": "Vocal Recording Engineer:",
+          "name": "Dong Yao Liu"
+        },
+        {
+          "role": "Engineer Assistant:",
+          "name": "Lily Kelso"
+        },
+        {
+          "role": "Engineer Assistant:",
+          "name": "Shihhao Cheng"
+        },
+        {
+          "role": "Engineer Assistant:",
+          "name": "Matey Hei"
+        },
+        {
+          "role": "Engineer Assistant:",
+          "name": "Jennifer Wang"
+        },
+        {
+          "role": "Engineer Assistant:",
+          "name": "Keith Du"
+        },
+        {
+          "role": "Score Mixing Engineer:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Score Mixing Engineer:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Mastering Engineer:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Audio Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Flute:",
+          "name": "Chris Freeman"
+        },
+        {
+          "role": "Oboe:",
+          "name": "Jesse Myers"
+        },
+        {
+          "role": "Alto Sax:",
+          "name": "Sultan Seilkhanov"
+        },
+        {
+          "role": "Tenor Sax:",
+          "name": "Andy Lin (Worpp)"
+        },
+        {
+          "role": "Trumpet I:",
+          "name": "Carlos Rivera"
+        },
+        {
+          "role": "Trumpet II:",
+          "name": "Jared Kaye"
+        },
+        {
+          "role": "Violin I:",
+          "name": "Luca Willoughby"
+        },
+        {
+          "role": "Violin I:",
+          "name": "Beatriz Martinez"
+        },
+        {
+          "role": "Violin II:",
+          "name": "Frederick Oliveira-Chevres"
+        },
+        {
+          "role": "Viola:",
+          "name": "Peter Tao"
+        },
+        {
+          "role": "Viola:",
+          "name": "Anwen Borgo"
+        },
+        {
+          "role": "Cello:",
+          "name": "Hailey Brasser"
+        },
+        {
+          "role": "Piano:",
+          "name": "Kit Hung"
+        },
+        {
+          "role": "Acoustic Guitar:",
+          "name": "Keith Du"
+        },
+        {
+          "role": "Upright Bass:",
+          "name": "Cate Yoder"
+        },
+        {
+          "role": "Drumset:",
+          "name": "Fan Cong"
+        },
+        {
+          "role": "Drumset:",
+          "name": "Fan Cong"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Coordinator:",
+          "name": "Marc Yu"
+        },
+        {
+          "role": "Session Conductor:",
+          "name": "Jack Richman"
+        },
+        {
+          "role": "Music Copyist:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "role": "Music Editor:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Session Videographer:",
+          "name": "Lang (Oscar) Qin"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Recorded at",
+          "name": "The Record Co."
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Created by",
+          "name": "Elsa Miller"
+        }
+      ],
+      "synopsis": "",
+      "extraSections": [],
+      "gridTitle": "Broadway Blues",
+      "pageCover": {
+        "object": "images/assets/covers/BWBL-Album-Cover.webp"
+      },
+      "preview": {
+        "object": "audio/BWBL-T01v1-S01-Like-It-s-A-Dream.mp3"
+      },
+      "order": 14,
+      "hasPage": true
+    },
+    {
+      "slug": "across-the-astral-sea-tekha",
+      "title": "Across the Astral Sea: Tekha",
+      "subtitle": "TTRPG / Adventure Pop Punk",
+      "cover": {
+        "object": "images/assets/ATAS-TEKHA Album Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Tekha",
+          "length": "2:49",
+          "audio": {
+            "object": "audio/TEKHA T01 Tekha.mp3"
+          }
+        },
+        {
+          "title": "Tekha (Instrumental)",
+          "length": "2:44",
+          "audio": {
+            "object": "audio/TEKHA T02 Tekha (Instrumental).mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=WZYwwtbkHT4&list=PLWLXJaKFBj4LLxc5oMhW_sYLBSPbaDUBP"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/across-the-astral-sea-tekha"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "role": "Voice of \"Tekha\":",
+          "name": "Zionna Brown"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Julian Cabrera"
+        },
+        {
+          "role": "Sound Designer:",
+          "name": "Caleb Skelly"
+        },
+        {
+          "role": "Dialogue Mixer:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Mixing & Mastering Engineer:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Audio Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Electric Guitar:",
+          "name": "Alejandro Espinosa"
+        },
+        {
+          "role": "Electric Guitar:",
+          "name": "Ananta Arora"
+        },
+        {
+          "role": "Electric Bass:",
+          "name": "Adrián Rincón"
+        },
+        {
+          "role": "Drums:",
+          "name": "Max Jaime"
+        }
+      ],
+      "synopsis": "",
+      "extraSections": [],
+      "gridTitle": "Across The Astral Sea: Tekha",
+      "pageCover": {
+        "object": "images/assets/ATAS-TEKHA Album Cover.webp"
+      },
+      "preview": {
+        "object": "audio/TEKHA-T01-Full-Character-Showcase.mp3"
+      },
+      "order": 15,
+      "hasPage": true
+    },
+    {
+      "slug": "sprout",
+      "title": "Sprout",
+      "subtitle": "Short Film / Orchestral",
+      "cover": {
+        "object": "images/assets/Sprout.webp"
+      },
+      "tracks": [
+        {
+          "title": "Growth Spurt",
+          "length": "2:15",
+          "audio": {
+            "object": "audio/SPRT-T01v1 M01 Growth Spurt.mp3"
+          }
+        },
+        {
+          "title": "Sprout (End Titles)",
+          "length": "0:17",
+          "audio": {
+            "object": "audio/SPRT-T02v1 M02 Sprout (End Titles).mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/sprout-original-soundtrack-single/1762065774"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/playlist?list=PLWLXJaKFBj4KT0NPJtfTtY78c2kYeVDeB"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/sprout-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/4y7P7WPCmV57fp5aYpHTQV?si=HVbsZp8gQ7Oll1XfG3pHmw"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Music Editor:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Mixing Engineer:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Music Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Woodwinds:",
+          "name": "Collin Vodicka"
+        }
+      ],
+      "synopsis": "A young sproutling discovers ‘coming-of-age’ isn’t all it’s cracked up to be, after finding some unfavorable growing pains in this story of familial acceptance.\n\nCreated by Addison Fujimoto",
+      "extraSections": [],
+      "gridTitle": "Sprout",
+      "pageCover": {
+        "object": "images/assets/Sprout.webp"
+      },
+      "preview": {
+        "object": "audio/SPRT-Social-Media-Preview.m4a"
+      },
+      "order": 16,
+      "hasPage": true
+    },
+    {
+      "slug": "the-dream-factory",
+      "title": "The Dream Factory",
+      "subtitle": "Short Film / Orchestral",
+      "cover": {
+        "object": "images/assets/DreamFactory/TDF Album Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "The Dream Factory",
+          "length": "2:10",
+          "audio": {
+            "object": "audio/TDF T01v1 M01 The Dream Factory.mp3"
+          }
+        },
+        {
+          "title": "The First Step of Every Journey",
+          "length": "2:16",
+          "audio": {
+            "object": "audio/TDF T02v1 M02 The First Step of Every Journey.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/the-dream-factory-original-soundtrack-single/1748444219"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=P81QJJvPt98&list=PLWLXJaKFBj4L8S97F7Q5zBBIzansFRndo"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/the-dream-factory-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/3B4ySRkGg4SQX5eOHDcBIc?si=5afzkeqVRHSR2c3KBvVYWg"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Audio Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Audio Director:",
+          "name": "Marc Yu"
+        },
+        {
+          "role": "Sound Designers:",
+          "name": "Caleb Skelly, Max Jaime"
+        },
+        {
+          "role": "Score Mixing Engineer:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Audio Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Woodwinds:",
+          "name": "Collin Vodicka"
+        },
+        {
+          "role": "Violin:",
+          "name": "Miles Acquaviva"
+        },
+        {
+          "role": "Cello:",
+          "name": "Hailey Brasser"
+        }
+      ],
+      "synopsis": "A fledging factory worker finally gets to try their hand at creating dreams. But under the stern eye of their mentor, things start going awry. Eventually, the mentor realizes that in order to make dreams come true, they can’t be crushed at the first mistake.\n\nCreated by Jiyoon Oh and Hyojin Shim",
+      "extraSections": [],
+      "gridTitle": "The Dream Factory",
+      "pageCover": {
+        "object": "images/assets/DreamFactory/TDF Album Cover.webp"
+      },
+      "preview": {
+        "object": "audio/TDF-Social-Media-Preview.mp3"
+      },
+      "order": 17,
+      "hasPage": true
+    },
+    {
+      "slug": "a-spell-to-break",
+      "title": "A Spell To Break",
+      "subtitle": "Short Film / Magical Fantasy",
+      "cover": {
+        "object": "images/assets/spell.webp"
+      },
+      "tracks": [
+        {
+          "title": "Under A Spell",
+          "length": "2:09",
+          "audio": {
+            "object": "audio/ASTB-T01v1 M01 Under A Spell.mp3"
+          }
+        },
+        {
+          "title": "It Takes A Village",
+          "length": "1:13",
+          "audio": {
+            "object": "audio/ASTB-T02v1 M02 It Takes A Village.mp3"
+          }
+        },
+        {
+          "title": "Luna and Sol",
+          "length": "0:33",
+          "audio": {
+            "object": "audio/ASTB-T03v1 M03 Luna and Sol.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/a-spell-to-break-original-soundtrack-single/1758017429"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=JKgVGGI9HTo&list=PLWLXJaKFBj4IZ6FUWu7w7SmIBmHf9q_vS"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/a-spell-to-break-original-soundtrack-1"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/5BkseWCHr3rMnTbxjfRx64?si=Bdl9KO6ZT4eZMvV3H4NFlA"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Music Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Woodwinds:",
+          "name": "Collin Vodicka"
+        },
+        {
+          "role": "Violins:",
+          "name": "Frederick Oliveira-Chevres"
+        },
+        {
+          "role": "Cello:",
+          "name": "Hailey Brasser"
+        }
+      ],
+      "synopsis": "A young witch, flooded with summon requests, starts to crumble under the weight of fulfilling them all. Her sprightly companion and the people of her small village help to carry the load, helping her realize that she doesn’t have to go through this alone.\n\nCreated by Isa Johnson, Dorothy Vu, and Ash Liang",
+      "extraSections": [],
+      "gridTitle": "A Spell To Break",
+      "pageCover": {
+        "object": "images/assets/spell.webp"
+      },
+      "preview": {
+        "object": "audio/ASTB Preview.m4a"
+      },
+      "order": 18,
+      "hasPage": true
+    },
+    {
+      "slug": "potion-pushas",
+      "title": "Potion Pushas",
+      "subtitle": "Video Game / Fantasy, Noir, Electronic",
+      "cover": {
+        "object": "images/assets/PTPS/PTPS Album Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Main Menu",
+          "length": "1:52",
+          "audio": {
+            "object": "audio/PTPS ST01v1 M01v4 Main Menu.mp3"
+          }
+        },
+        {
+          "title": "City Town Level",
+          "length": "2:17",
+          "audio": {
+            "object": "audio/PTPS ST02v1 M02v2 City Town Level.mp3"
+          }
+        },
+        {
+          "title": "Factory Sewer Level",
+          "length": "2:34",
+          "audio": {
+            "object": "audio/PTPS ST03v1 M03v2 Factory Sewer Level.mp3"
+          }
+        },
+        {
+          "title": "Wizard HQ Level",
+          "length": "2:35",
+          "audio": {
+            "object": "audio/PTPS ST04v1 M04v2 Wizard HQ Level.mp3"
+          }
+        },
+        {
+          "title": "Hideout",
+          "length": "2:05",
+          "audio": {
+            "object": "audio/PTPS ST05v1 M05v2 Hideout.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/potion-pushas-original-soundtrack-ep/1720639972"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Pr0vJRD4IVg&list=PLWLXJaKFBj4KOp6taihy560geeDubDSo5"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/potion-pushas-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/3YY1uPNJIlVXBsYz2nuMLR?si=--9ts-pES86-w57yUsSwUg"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Flutes / World Flutes:",
+          "name": "Gret Price"
+        },
+        {
+          "role": "Tenor Saxophone:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Violin:",
+          "name": "Miles Acquaviva"
+        },
+        {
+          "role": "Electric Guitar:",
+          "name": "Cheng-Wei Tseng"
+        },
+        {
+          "role": "Acoustic Guitar:",
+          "name": "Keith Zeyu Du"
+        },
+        {
+          "role": "Drum Set:",
+          "name": "Fan Cong"
+        }
+      ],
+      "synopsis": "Play as Snaggletooth, a young goblin who is struggling to make ends meet in the corrupt and dark city of Dawnshroud. Snaggletooth aims to propel himself into a better life by selling potions and completing favors for other members of the city. However, the Evil Ministry of Potions has a team of elite wizards patrolling the city and monopolizing the potions for themselves. Fight back against the system and try to carve out a life for yourself.\n\nCreated by Holden Kittelberger, Tyler Cowles, Elias Swartz, Kuangyi Hu, and Isabella Bock",
+      "extraSections": [],
+      "gridTitle": "Potion Pushas",
+      "pageCover": {
+        "object": "images/assets/PTPS/PTPS Album Cover.webp"
+      },
+      "preview": {
+        "object": "audio/PTPS ST01v1 M01v4 Main Menu.mp3"
+      },
+      "order": 19,
+      "hasPage": true
+    },
+    {
+      "slug": "beach-trip",
+      "title": "Beach Trip!",
+      "subtitle": "Short Film / Country Comedy",
+      "cover": {
+        "object": "images/assets/BTRP.webp"
+      },
+      "tracks": [
+        {
+          "title": "Doggone Frog-Gone",
+          "length": "0:19",
+          "audio": {
+            "object": "audio/BTRP-T01v1 M01 Doggone Frog-Gone.mp3"
+          }
+        },
+        {
+          "title": "Just An Ornery Seagull",
+          "length": "0:43",
+          "audio": {
+            "object": "audio/BTRP-T02v1 M04 Just An Ornery Seagull.mp3"
+          }
+        },
+        {
+          "title": "Well I'll Be...",
+          "length": "0:54",
+          "audio": {
+            "object": "audio/BTRP-T03v1 M02 Well I'll Be....mp3"
+          }
+        },
+        {
+          "title": "Apocalypse Country",
+          "length": "0:29",
+          "audio": {
+            "object": "audio/BTRP-T04v1 M03S Apocalypse Country.mp3"
+          }
+        },
+        {
+          "title": "The Beach Don't Rise",
+          "length": "0:44",
+          "audio": {
+            "object": "audio/BTRP-T05v1 M05 The Beach Don't Rise.mp3"
+          }
+        },
+        {
+          "title": "Apocalypse Country (End Titles) (ft. G Rockwell)",
+          "length": "0:34",
+          "audio": {
+            "object": "audio/BTRP-T06v1 M06 Apocalypse Country (End Titles) (ft. G Rockwell).mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/beach-trip-original-soundtrack-single/1756664480"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=rQNnGy5i-hc&list=PLWLXJaKFBj4JLjVx9TwwGjJJQJZ6L1FJ6"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/beach-trip-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/3ykOoPeztpg9JEMnlyEkZy?si=LiU9SIuuR8GQ2GB2PceIwQ"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Music Production Services:",
+          "name": "Wavyrn"
+        },
+        {
+          "role": "Score Mixing Engineer:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Music Editor:",
+          "name": "Max Jaime"
+        },
+        {
+          "role": "Field Recording Engineer:",
+          "name": "Gret Price"
+        },
+        {
+          "role": "Guitar Recording Engineer:",
+          "name": "Dong Yao Liu"
+        },
+        {
+          "role": "Assistant SFX Editor:",
+          "name": "Neil Small"
+        },
+        {
+          "role": "Audio Technical Assistant:",
+          "name": "Angelica Ramos"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Featuring G Rockwell on Banjo",
+          "name": ""
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Whistling:",
+          "name": "Ela Brown"
+        },
+        {
+          "role": "Kazoo:",
+          "name": "Zionna Brown"
+        },
+        {
+          "role": "Harmonica:",
+          "name": "Renzo Cheesman"
+        },
+        {
+          "role": "Flutes:",
+          "name": "Gret Price"
+        },
+        {
+          "role": "Trumpet:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Acoustic Guitar:",
+          "name": "Keith Du"
+        },
+        {
+          "role": "Electric Guitar:",
+          "name": "Eddie Tseng"
+        },
+        {
+          "role": "Upright Bass:",
+          "name": "Cate Yoder"
+        },
+        {
+          "role": "Drums:",
+          "name": "Brady Thomas"
+        }
+      ],
+      "synopsis": "A father decides to take his kids on a small vacation to the beach… in the middle of an apocalyptic wasteland! Hijinks with crashing cars, giant birds, and frogs ensue.\n\nCreated by Cara Fulton and Michelle Dankowitz",
+      "extraSections": [],
+      "gridTitle": "Beach Trip!",
+      "pageCover": {
+        "object": "images/assets/BTRP.webp"
+      },
+      "preview": {
+        "object": "audio/ASTB-Preview.m4a"
+      },
+      "order": 20,
+      "hasPage": true
+    },
+    {
+      "slug": null,
+      "tracks": [],
+      "socials": [],
+      "credits": [],
+      "synopsis": "",
+      "extraSections": [],
+      "title": "A Bard’s Tale: The Plane of Elemental Chaos Vol. 1",
+      "gridTitle": "A Bard’s Tale: The Plane of Elemental Chaos Vol. 1",
+      "subtitle": "Library Music / Contemporary",
+      "cover": {
+        "object": "images/assets/DND+ELM+Album+Cover.webp"
+      },
+      "pageCover": null,
+      "preview": null,
+      "order": 21,
+      "hasPage": false
+    },
+    {
+      "slug": "stalling",
+      "title": "Stalling",
+      "subtitle": "Short Film / Musical Comedy",
+      "cover": {
+        "object": "images/assets/STL+Album+Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Bel Defecanto",
+          "length": "1:18",
+          "audio": {
+            "object": "audio/T01v1 M03-04 Bel Defecanto.mp3"
+          }
+        },
+        {
+          "title": "Overflowing Toilet Woes",
+          "length": "1:49",
+          "audio": {
+            "object": "audio/T02v1 M05v3 Overflowing Toilet Woes.mp3"
+          }
+        },
+        {
+          "title": "Stall Jokes Aside...",
+          "length": "0:46",
+          "audio": {
+            "object": "audio/T03v1 M06v3 Stall Jokes Aside....mp3"
+          }
+        },
+        {
+          "title": "At Shit's End",
+          "length": "1:00",
+          "audio": {
+            "object": "audio/T04v1 M10v4 At Shit's End.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/stalling-original-soundtrack-ep/1723769594"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=ESmaQUJ9sgs&list=PLWLXJaKFBj4IzUVlobtGydQUJzWJU2JH2"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/stalling-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/0rn8tmKaGLTgjNhp8jcNpt?si=RTuexBT3RP-qqdnYq1hbLg"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Soprano:",
+          "name": "Sara Bunge"
+        },
+        {
+          "role": "Soprano:",
+          "name": "Rachel Sullivan"
+        },
+        {
+          "role": "Vocals:",
+          "name": "Katie Rupinski"
+        },
+        {
+          "role": "Flute:",
+          "name": "Logan Mitchell"
+        },
+        {
+          "role": "Saxophones:",
+          "name": "James Steele"
+        },
+        {
+          "role": "Trumpet:",
+          "name": "Austin Leshock"
+        },
+        {
+          "role": "Violin:",
+          "name": "Miles Acquaviva"
+        },
+        {
+          "role": "Guitar:",
+          "name": "Nick Rozzell"
+        },
+        {
+          "role": "Upright Bass:",
+          "name": "Will Figler"
+        },
+        {
+          "role": "Drumset",
+          "name": "Max Jaime"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Score Mixing & Mastering Engineer:",
+          "name": "Max Jaime"
+        }
+      ],
+      "synopsis": "Stalling tells the story of a 62-year-old woman who is having some trouble taking a stool sample in the bathroom. She hallucinates a conversation with the toilet, about what it means to be valued when uncontrollable factors hold you back. Ultimately, she realizes that someone’s love for her will not diminish, even if her physical state does.\n\nDirected by Morgan Berg; Edited by Madison Chute",
+      "extraSections": [],
+      "gridTitle": "Stalling",
+      "pageCover": {
+        "object": "images/assets/STL+Album+Cover.webp"
+      },
+      "preview": {
+        "object": "audio/STL+DEMO+M10+At+Shit_s+End.mp3"
+      },
+      "order": 22,
+      "hasPage": true
+    },
+    {
+      "slug": "shpilkes",
+      "title": "Shpilkes",
+      "subtitle": "Short Film / Psychological Thriller",
+      "cover": {
+        "object": "images/assets/shp.webp"
+      },
+      "tracks": [
+        {
+          "title": "Tokhter's Visit",
+          "length": "0:44",
+          "audio": {
+            "object": "audio/SHP-T01v1 M01v3 Tokhter's Visit.mp3"
+          }
+        },
+        {
+          "title": "Bubbe Careful Now",
+          "length": "1:24",
+          "audio": {
+            "object": "audio/SHP-T02v1 M02v3 Bubbe Careful Now.mp3"
+          }
+        },
+        {
+          "title": "Here Tate, Gone Tomorrow",
+          "length": "0:55",
+          "audio": {
+            "object": "audio/SHP-T03v1 M03v3 Here Tate, Gone Tomorrow.mp3"
+          }
+        },
+        {
+          "title": "Brood and Bruder",
+          "length": "1:28",
+          "audio": {
+            "object": "audio/SHP-T04v1 M04v3 Brood and Bruder.mp3"
+          }
+        },
+        {
+          "title": "Shpilkes",
+          "length": "0:35",
+          "audio": {
+            "object": "audio/SHP-T05v1 M05v3 Shpilkes.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/shpilkes-original-soundtrack-ep/1711634550"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=RBrmbq407oM&list=PLWLXJaKFBj4IzMm22ilhuJE1ERE29RBq7"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/shpilkes-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/5ewK2hWeZKTHqhQANfK2pH?si=b80mab2QQye5Js6Zlq3Rmw"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Original Soundtrack by:",
+          "name": "Marc Yu"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Vocals:",
+          "name": "Katie Rupinski"
+        },
+        {
+          "role": "Violin:",
+          "name": "Logan Mitchell"
+        },
+        {
+          "role": "Viola:",
+          "name": "Simon B. Amaya Price"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Score Mixing & Mastering Engineer:",
+          "name": "Austin Leshock"
+        }
+      ],
+      "synopsis": "Eva, an anxiety ridden teenager, must sit through a family dinner as a panic attack consumes her. On the precipice of her graduation from high school she is gathered with her brother, cousins, father and grandmother while trying to work through the torment in her mind. Her strenuous relationship with her father pushes her to madness as she tries to fight through the issue at hand. This leads to a tumultuous fight with her younger brother.\n\nDirected by Morgan Berg; Edited by Madison Chute",
+      "extraSections": [],
+      "gridTitle": "Shpilkes",
+      "pageCover": {
+        "object": "images/assets/shp.webp"
+      },
+      "preview": {
+        "object": "audio/SHP_Soundtrack_Preview_v2.mp3"
+      },
+      "order": 23,
+      "hasPage": true
+    },
+    {
+      "slug": null,
+      "tracks": [],
+      "socials": [],
+      "credits": [],
+      "synopsis": "",
+      "extraSections": [],
+      "title": "Missing Twin",
+      "gridTitle": "Missing Twin",
+      "subtitle": "Feature Film / Drama, Thriller",
+      "cover": {
+        "object": "images/assets/HMT+Album+Cover.webp"
+      },
+      "pageCover": null,
+      "preview": null,
+      "order": 24,
+      "hasPage": false
+    },
+    {
+      "slug": null,
+      "tracks": [],
+      "socials": [],
+      "credits": [],
+      "synopsis": "",
+      "extraSections": [],
+      "title": "A Bard’s Tale: Norse Vol. 1",
+      "gridTitle": "A Bard’s Tale: Norse Vol. 1",
+      "subtitle": "Library Music / Norse, Folk, Metal",
+      "cover": {
+        "object": "images/assets/DND+NRS+Album+Cover.webp"
+      },
+      "pageCover": null,
+      "preview": {
+        "object": "audio/NRS+DEMO+105+Pursuit.mp3"
+      },
+      "order": 25,
+      "hasPage": false
+    },
+    {
+      "slug": "alistair",
+      "title": "Alistair",
+      "subtitle": "Video Game / Electronic Horror",
+      "cover": {
+        "object": "images/assets/BXR+Album+Cover.webp"
+      },
+      "tracks": [
+        {
+          "title": "Family",
+          "length": "2:04",
+          "audio": {
+            "object": "audio/BXR T01v1 M20v2 Family.mp3"
+          }
+        },
+        {
+          "title": "A Tragic Story",
+          "length": "1:36",
+          "audio": {
+            "object": "audio/BXR T02v1 M21v2 A Tragic Story.mp3"
+          }
+        },
+        {
+          "title": "Lily",
+          "length": "2:20",
+          "audio": {
+            "object": "audio/BXR T03v1 M22v5 Lily.mp3"
+          }
+        },
+        {
+          "title": "Awake",
+          "length": "2:28",
+          "audio": {
+            "object": "audio/BXR T04v1 M01v2 Awake.mp3"
+          }
+        },
+        {
+          "title": "Into the Void Again",
+          "length": "1:04",
+          "audio": {
+            "object": "audio/BXR T05v1 M02v2 Into the Void Again.mp3"
+          }
+        },
+        {
+          "title": "Resurfacing",
+          "length": "1:55",
+          "audio": {
+            "object": "audio/BXR T06v1 M04v1 Resurfacing.mp3"
+          }
+        },
+        {
+          "title": "Alistair the Rabbit",
+          "length": "3:37",
+          "audio": {
+            "object": "audio/BXR T07v1 M06v1 Alistair the Rabbit.mp3"
+          }
+        },
+        {
+          "title": "Portal to Sinister Depths",
+          "length": "2:42",
+          "audio": {
+            "object": "audio/BXR T08v1 M07Bv1 Portal to Sinister Depths.mp3"
+          }
+        },
+        {
+          "title": "Promise I Won't Hurt You",
+          "length": "2:25",
+          "audio": {
+            "object": "audio/BXR T09v1 M10Av1 Promise I Won't Hurt You.mp3"
+          }
+        },
+        {
+          "title": "Don't Let Me Go",
+          "length": "4:23",
+          "audio": {
+            "object": "audio/BXR T10v1 M09Bv1 Don't Let Me Go.mp3"
+          }
+        },
+        {
+          "title": "I'm Dead",
+          "length": "2:36",
+          "audio": {
+            "object": "audio/BXR T11v1 M13Bv1 I'm Dead.mp3"
+          }
+        },
+        {
+          "title": "Already Gone",
+          "length": "2:34",
+          "audio": {
+            "object": "audio/BXR T12v1 M10Bv1 Already Gone.mp3"
+          }
+        },
+        {
+          "title": "The Dark Forest",
+          "length": "3:54",
+          "audio": {
+            "object": "audio/BXR T13v1 M15v2 The Dark Forest.mp3"
+          }
+        },
+        {
+          "title": "The Fog",
+          "length": "3:54",
+          "audio": {
+            "object": "audio/BXR T14v1 M16v1 The Fog.mp3"
+          }
+        },
+        {
+          "title": "Suite",
+          "length": "6:17",
+          "audio": {
+            "object": "audio/BXR T15v1 M00v2 Suite.mp3"
+          }
+        }
+      ],
+      "socials": [
+        {
+          "kind": "appleMusic",
+          "url": "https://music.apple.com/us/album/alistair-original-soundtrack/1763079357"
+        },
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=RSAVFV_l184&list=PLWLXJaKFBj4JGPpy9yVv_AgTkdMPE1XGR&index=1"
+        },
+        {
+          "kind": "soundcloud",
+          "url": "https://soundcloud.com/marcyumusic/sets/alistair-original-soundtrack"
+        },
+        {
+          "kind": "spotify",
+          "url": "https://open.spotify.com/album/6JlpXzUq6o0mvgXUB4sxrq?si=vcThBiFVTQ-r425Pvhed2w"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Music by:",
+          "name": "Marc Yu and Miles Acquaviva"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "Vocals:",
+          "name": "Alyssa Fabian"
+        },
+        {
+          "role": "Flutes:",
+          "name": "Gret Price"
+        },
+        {
+          "role": "Oboe/Clarinet:",
+          "name": "Collin Vodicka"
+        },
+        {
+          "role": "Trumpet/Trombone:",
+          "name": "Izzi Guzman"
+        },
+        {
+          "role": "Harp:",
+          "name": "Rhiannon Ramsey-Brimberg"
+        },
+        {
+          "role": "Violin:",
+          "name": "Logan Mitchell"
+        },
+        {
+          "role": "Guitar:",
+          "name": "Quinten Cohen"
+        },
+        {
+          "role": "Electric Bass:",
+          "name": "Adrían Ríncon"
+        },
+        {
+          "role": "Double Bass:",
+          "name": "Will Figler"
+        },
+        {
+          "type": "break"
+        },
+        {
+          "role": "",
+          "name": "Created for the Berklee XR Game Jam"
+        }
+      ],
+      "synopsis": "",
+      "extraSections": [],
+      "gridTitle": "Alistair",
+      "pageCover": {
+        "object": "images/assets/BXR+Album+Cover.webp"
+      },
+      "preview": {
+        "object": "audio/BXR-Preview.m4a"
+      },
+      "order": 26,
+      "hasPage": true
+    }
+  ],
+  "orphanPages": [],
+  "credits": {
+    "sections": [
+      {
+        "heading": "Credits",
+        "level": 1,
+        "items": [
+          {
+            "type": "credit",
+            "title": "Missing Twin",
+            "detail": "Lifetime Feature Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Moonstruck",
+            "detail": "Feature Film | Arranger"
+          },
+          {
+            "type": "credit",
+            "title": "The Greek Aisle",
+            "detail": "Hallmark Feature Film | Score Production Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "A Paris Proposal",
+            "detail": "Hallmark Feature Film | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "A Very Venice Romance",
+            "detail": "Hallmark Feature Film | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "An American in Austen",
+            "detail": "Hallmark Feature Film | Music Editor & Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "Daydreamers",
+            "detail": "Feature Film | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "Joyeux Noel",
+            "detail": "Hallmark Feature Film | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "The Lift",
+            "detail": "Feature Film | Composer Assistant"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "credit",
+            "title": "Stone Lions Don't Roar",
+            "detail": "Short Film | Sound Supervisor, Composer, Casting Director"
+          },
+          {
+            "type": "credit",
+            "title": "Annie's Asylum",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Hoodwink",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Kreachur Kichin",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Puddle",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Starting Line",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "The Dance of Falling Leaves",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "The Dream Factory",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "The Magical Unicorn Tales",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "The Moon Stole My Stripes",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Upstream",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Vermin",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Swan Song",
+            "detail": "Short Film | Sound Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "A Spell To Break",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Afterlife",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Back Home",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Beach Trip!",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Broadway Blues",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Chinatown Love",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Claws & Order",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Feeling Batty",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Reach",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Scamper",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Serein",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Shpilkes",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Sprout",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Stalling",
+            "detail": "Short Film | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Pages",
+            "detail": "Short Film | Sound Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Paused",
+            "detail": "Short Film | Co-Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Survivors",
+            "detail": "Short Film | Co-Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Inheritance",
+            "detail": "Short Film | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "Ceiba Y Sus Raíces Taínas",
+            "detail": "Short Film | Music Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "Zomboban",
+            "detail": "Video Game | Music Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "Sweet Hearts",
+            "detail": "Short Film | Music Producer"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "credit",
+            "title": "Ridley Jones",
+            "detail": "Netflix TV Series | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "The Ideal City",
+            "detail": "TV Series | Composer Assistant"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "credit",
+            "title": "Resurgence of the Storm",
+            "detail": "Video Game | Audio Director, Principal Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Soul Harbor",
+            "detail": "Video Game | Audio Director, Principal Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Beat Tender",
+            "detail": "Video Game | Audio Director, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Temporal Vendetta",
+            "detail": "Video Game | Audio Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Toadled: Eating Frenzy",
+            "detail": "Video Game | Audio Director"
+          },
+          {
+            "type": "credit",
+            "title": "Toggle",
+            "detail": "Video Game | Audio Director, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Shuriken Saga",
+            "detail": "Video Game | Audio Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Sea of Remnants",
+            "detail": "Video Game | Additional Lyricist, Vocal Producer"
+          },
+          {
+            "type": "credit",
+            "title": "Arena Crunch",
+            "detail": "Video Game | Audio Director"
+          },
+          {
+            "type": "credit",
+            "title": "Cosmic",
+            "detail": "Video Game | Audio Director"
+          },
+          {
+            "type": "credit",
+            "title": "Jade Island Simulator",
+            "detail": "Video Game | Audio Director"
+          },
+          {
+            "type": "credit",
+            "title": "Space Shark",
+            "detail": "Video Game | Audio Director"
+          },
+          {
+            "type": "credit",
+            "title": "Swaplings",
+            "detail": "Video Game | Audio Director"
+          },
+          {
+            "type": "credit",
+            "title": "Barrier",
+            "detail": "Video Game | Audio Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "Cursed Arena",
+            "detail": "Video Game | Audio Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "Mummy Unbound",
+            "detail": "Video Game | Audio Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "Oh Fugg!",
+            "detail": "Video Game | Audio Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "The Burrow",
+            "detail": "Video Game | Audio Supervisor"
+          },
+          {
+            "type": "credit",
+            "title": "lily's world XD",
+            "detail": "Video Game | Music Supervisor, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Alistair",
+            "detail": "Video Game | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Potion Pushas",
+            "detail": "Video Game | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Roger \"Roger Williams\" Williams",
+            "detail": "Video Game | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "MonCurse",
+            "detail": "Video Game | Music Producer"
+          },
+          {
+            "type": "credit",
+            "title": "Esception",
+            "detail": "Video Game | Sound Designer"
+          },
+          {
+            "type": "credit",
+            "title": "Mushroom Kid's Big Grass Sword",
+            "detail": "Video Game | Music Coordinating Consultant"
+          },
+          {
+            "type": "credit",
+            "title": "HeartLinks: A Puzzle Called Love",
+            "detail": "Video Game | Voice-Over Producer"
+          },
+          {
+            "type": "credit",
+            "title": "Identity V",
+            "detail": "Video Game | Additional Lyricist"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "credit",
+            "title": "Nightingale’s Piano Bar (Disney Wish)",
+            "detail": "Disneyland Cruise Line | Arranger"
+          },
+          {
+            "type": "credit",
+            "title": "City of Zootopia: Artist Loft Storefront",
+            "detail": "Disneyland Parks | Arranger"
+          },
+          {
+            "type": "credit",
+            "title": "Disney Princess Cavalcade",
+            "detail": "Disneyland Parks | Arranger"
+          },
+          {
+            "type": "credit",
+            "title": "Avengers, Assemble!",
+            "detail": "Disneyland Parks | Editor Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "The Amazing Spider-Man!",
+            "detail": "Disneyland Parks | Editor Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "Doctor Strange: Mysteries of the Mystic Arts",
+            "detail": "Disneyland Parks | Editor Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "The Warriors of Wakanda",
+            "detail": "Disneyland Parks | Editor Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "Star Wars: Galactic Starcruiser",
+            "detail": "Disneyland Parks | Editor Assistant"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "credit",
+            "title": "Tales of the Norse Vol. 1",
+            "detail": "Audio Library | Audio Director, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Tales of Elemental Chaos Vol. 1",
+            "detail": "Audio Library | Audio Director, Composer"
+          },
+          {
+            "type": "credit",
+            "title": "The High Citadel",
+            "detail": "Library Music | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "The Spiral Staircase",
+            "detail": "Library Music | Composer Assistant"
+          },
+          {
+            "type": "credit",
+            "title": "Through the Interface",
+            "detail": "Library Music | Composer Assistant"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "credit",
+            "title": "Fatebound: The Musical",
+            "detail": "Musical | Producer"
+          },
+          {
+            "type": "credit",
+            "title": "VOISTAR Project",
+            "detail": "Virtual Singer Library | Producer"
+          },
+          {
+            "type": "credit",
+            "title": "Gladwell",
+            "detail": "Podcast | Audio Director | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Across the Astral Sea: Tekha",
+            "detail": "TTRPG Campaign | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Preludes for Emma",
+            "detail": "Original Composition | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Pilot Growth Equity",
+            "detail": "Private Equity Conference featuring President Clinton | Composer"
+          },
+          {
+            "type": "credit",
+            "title": "Commit Together",
+            "detail": "Video Poetry | Composer"
+          }
+        ]
+      },
+      {
+        "heading": "Awards",
+        "level": 1,
+        "items": [
+          {
+            "type": "credit",
+            "title": "Outstanding Achievement in Leadership (2023)",
+            "detail": "Berklee College of Music"
+          },
+          {
+            "type": "credit",
+            "title": "Recognition of Leadership in Screen Scoring (2023)",
+            "detail": "Berklee College of Music"
+          },
+          {
+            "type": "credit",
+            "title": "Certificate of Recognition (2023)",
+            "detail": "Charleston Music Competition"
+          },
+          {
+            "type": "credit",
+            "title": "Outstanding Teacher (2023)",
+            "detail": "Global Music Organization"
+          },
+          {
+            "type": "credit",
+            "title": "Curtain Up Musical Theater Winner (2022)",
+            "detail": "Berklee College of Music"
+          },
+          {
+            "type": "credit",
+            "title": "Certificate of Recognition (2022)",
+            "detail": "Charleston Music Competition"
+          },
+          {
+            "type": "credit",
+            "title": "Best Soundtrack Award (2021)",
+            "detail": "Berklee XR Game Jam"
+          },
+          {
+            "type": "credit",
+            "title": "Outstanding Achievement in Leadership (2020)",
+            "detail": "Berklee College of Music"
+          },
+          {
+            "type": "credit",
+            "title": "Most Innovative Person Award (2008)",
+            "detail": "World Summit on Innovation & Entrepreneurship"
+          },
+          {
+            "type": "credit",
+            "title": "Young Steinway Artist (2008)",
+            "detail": "Steinway & Sons"
+          },
+          {
+            "type": "credit",
+            "title": "Davidson Fellows Award (2007)",
+            "detail": "Davidson Institute"
+          }
+        ]
+      },
+      {
+        "heading": "Project Recognitions",
+        "level": 2,
+        "items": [
+          {
+            "type": "credit",
+            "title": "Alumni Choice Award (2026) | The Dance of Falling Leaves",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Best 3D Animation (2026) | Swan Song",
+            "detail": "New York Short Animation Festival"
+          },
+          {
+            "type": "credit",
+            "title": "Best in Show, BFA 3D Animation and Visual Effects (2026) | Swan Song",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Film of Distinction (2026) | Reach",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Best Stop Motion Award (2025) | Puddle",
+            "detail": "New York Short Animation Festival"
+          },
+          {
+            "type": "credit",
+            "title": "Film of Distinction (2025) | Puddle",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Film of Distinction (2025) | Starting Line",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Film of Distinction (2025) | The Magical Unicorn Tales",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Film of Distinction (2025) | Upstream",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Silver Student Award (2025) | Sprout",
+            "detail": "Collision Awards"
+          },
+          {
+            "type": "credit",
+            "title": "Best Student Animation (2024) | Sprout",
+            "detail": "DRAWTASTIC Animation Festival"
+          },
+          {
+            "type": "credit",
+            "title": "Best in Show, BFA 3D Animation and Visual Effects (2024) | The Dream Factory",
+            "detail": "SVA"
+          },
+          {
+            "type": "credit",
+            "title": "Audience Award (2023) | Ceiba Y Sus Raíces Taínas",
+            "detail": "Lusca Fantastic Film Fest"
+          }
+        ]
+      },
+      {
+        "heading": "Official Selections & Screenings",
+        "level": 2,
+        "items": [
+          {
+            "type": "credit",
+            "title": "All Asian Independent Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "ASIFA-East Animation Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Astoria Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Brooklyn SciFi Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Bushwick Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "CineYouth Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Crazy Talented Asians and Friends",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "DePaul's Premiere Film Showcase",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "DRAWTASTIC Animation Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Dreamhack Indie Playground Exhibitor Dallas",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Fist Up Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Game Devs of Color Expo",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "International Puerto Rican Heritage Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Los Angeles Animation Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Lusca Fantastic Film Fest",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Mesa International Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "New York Animation Film Awards",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "New York Indie Shorts Awards",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "New York Latino Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "New York Short Animation Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Nonbinary Coded Games",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "OTK Network Winter Games Expo",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "PAX Rising",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Seattle International Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Short Short Fest",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Student Los Angeles Film Awards",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Taiwan International Children's Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Wholesome Direct",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Women In Animation NYC Film Festival",
+            "detail": ""
+          },
+          {
+            "type": "credit",
+            "title": "Women-Led Games Summer Showcase",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "heading": "Other Recognitions",
+        "level": 1,
+        "items": [
+          {
+            "type": "group",
+            "text": "Notable Performances"
+          },
+          {
+            "type": "text",
+            "text": "BBC Proms at the Royal Albert Hall"
+          },
+          {
+            "type": "text",
+            "text": "Carnegie Hall with Lang Lang"
+          },
+          {
+            "type": "text",
+            "text": "GRAMMYs’ Salute to Classical Music at Disney Hall"
+          },
+          {
+            "type": "text",
+            "text": "US China Strategic Economic Dialogue; George W. Bush Administration"
+          },
+          {
+            "type": "text",
+            "text": "World Summit on Innovation and Entrepreneurship in Dubai"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "group",
+            "text": "Notable Orchestral Performances"
+          },
+          {
+            "type": "text",
+            "text": "Warsaw National Philharmonic"
+          },
+          {
+            "type": "text",
+            "text": "Reno Philharmonic"
+          },
+          {
+            "type": "text",
+            "text": "California Philharmonic Orchestra"
+          },
+          {
+            "type": "text",
+            "text": "West Michigan Symphony Orchestra"
+          },
+          {
+            "type": "text",
+            "text": "Mobile Symphony Orchestra"
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "group",
+            "text": "News, Television, Documentary, Book, and Speaking Appearances"
+          },
+          {
+            "type": "credit",
+            "title": "My Brilliant Brain",
+            "detail": "National Geographic Documentary"
+          },
+          {
+            "type": "credit",
+            "title": "Far from the Tree",
+            "detail": "NY Times Best Seller by Andrew Solomon"
+          },
+          {
+            "type": "credit",
+            "title": "Off the Charts",
+            "detail": "by Ann Hulbert"
+          },
+          {
+            "type": "text",
+            "text": "**Conferences:** SENG, Idea Festival, Committee of 100"
+          },
+          {
+            "type": "text",
+            "text": "**News:** CNN, BBC, MSNBC, Rai 1, NPR"
+          },
+          {
+            "type": "text",
+            "text": "**Newspapers:** LA Times, NY Times, Chicago Tribune, Washington Post"
+          }
+        ]
+      }
+    ],
+    "posters": [
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/Posters/Moonstruck.webp"
+        },
+        "title": "Moonstruck (2024)",
+        "caption": ""
+      },
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/The Dream Factory.webp"
+        },
+        "title": "The Dream Factory (2024)",
+        "caption": "*Winner of Best in Show in BFA 3D Animation and Visual Effects at the School of Visual Arts*"
+      },
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/Posters/Ceiba Y Sus Raíces Taínas.webp"
+        },
+        "title": "Ceiba Y Sus Raíces Taínas (2023)",
+        "caption": "*Winner of* Audience Award for Local Animation *at LUSCA Film Fest*"
+      },
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/Posters/Ridley Jones.webp"
+        },
+        "title": "Ridley Jones (2021-2023)",
+        "caption": "*Winner of* Best Animation *at the 2022 Kidscreen Awards, Nominated for GLAAD Media Award and TCA Award*"
+      },
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/Posters/Avengers Campus.webp"
+        },
+        "title": "Avengers Campus at Disney California Adventure Park (2021)",
+        "caption": ""
+      },
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/clawsandorder.webp"
+        },
+        "title": "Claws and Order (2024)",
+        "caption": ""
+      },
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/ROTS Album Cover.webp"
+        },
+        "title": "Resurgence of the Storm (2024)",
+        "caption": ""
+      },
+      {
+        "side": "left",
+        "image": {
+          "object": "images/assets/covers/ARNC-Album-Cover.webp"
+        },
+        "title": "Arena Crunch (2024)",
+        "caption": ""
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/Posters/A Paris Proposal.webp"
+        },
+        "title": "A Paris Proposal (2023)",
+        "caption": ""
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/Posters/Stalling.webp"
+        },
+        "title": "Stalling (2021)",
+        "caption": "*Adapted for and Winner of Curtain Up!*"
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/Posters/Alistair.webp"
+        },
+        "title": "Alistair (2021)",
+        "caption": "*Winner of* Best Soundtrack *at the Berklee XR Game Jam*"
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/Posters/A Bard's Tale Norse.webp"
+        },
+        "title": "A Bard's Tale: Norse Vol. 1 (2023)",
+        "caption": ""
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/Posters/Through the Interface.webp"
+        },
+        "title": "Through the Interface (2022)",
+        "caption": "*Winner of* Crime / Investigative Track of the Year *at the Mark Awards*"
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/Sprout.webp"
+        },
+        "title": "Sprout (2022)",
+        "caption": "*Winner of* Best Student Animation *at the DRAWTASTIC Animation Festival*"
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/spell.webp"
+        },
+        "title": "A Spell to Break (2024)",
+        "caption": "*Official Selection at CineYouth 2025*"
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/ATAS-TEKHA Album Cover.webp"
+        },
+        "title": "Across the Astral Sea - Tekha (2024)",
+        "caption": ""
+      },
+      {
+        "side": "right",
+        "image": {
+          "object": "images/assets/cosmic.webp"
+        },
+        "title": "Cosmic (2024)",
+        "caption": ""
+      }
+    ]
+  }
+}

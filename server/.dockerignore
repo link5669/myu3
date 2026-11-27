@@ -7,3 +7,4 @@ storage.rules
 *.json.bak
 *serviceAccount*.json
 *-firebase-adminsdk-*.json
+editor-setup

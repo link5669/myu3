@@ -14,3 +14,16 @@ export const imageUrl = (key) => `${API_URL}/media/images/${encodePath(key)}.web
 
 /** Audio file name as stored in the bucket, e.g. audioUrl("TDF T01v1 M01 The Dream Factory.mp3") */
 export const audioUrl = (name) => `${API_URL}/media/audio/${encodePath(name)}`;
+
+export { API_URL };
+
+/**
+ * URL for a media reference stored in site content:
+ *   { object: "images/…" | "audio/…" }  a file in the bucket, served by the backend
+ *   { url: "https://…" }                 an external file
+ */
+export const mediaSrc = (ref) => {
+  if (!ref) return "";
+  if (ref.object) return `${API_URL}/media/${encodePath(ref.object)}`;
+  return ref.url || "";
+};

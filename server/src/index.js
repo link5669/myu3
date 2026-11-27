@@ -4,6 +4,7 @@
 //   GET /api/health                 -> { ok: true }
 //   GET /api/media/:kind            -> [{ path, size, contentType, updated }]   kind = images | audio
 //   GET /media/:kind/<object path>  -> file bytes (supports Range for audio seeking, ETag/304)
+//   /api/albums, /api/credits, /api/editor/*  -> site content and the editor (see routes.js)
 
 // @google-cloud/storage's HTTP layer (teeny-request) attaches 11+ listeners to each download stream,
 // tripping Node's default limit of 10 on every request. Memory is flat under load, so it's not a leak.
@@ -12,6 +13,7 @@ require("events").EventEmitter.defaultMaxListeners = 20;
 const express = require("express");
 const cors = require("cors");
 const { bucket } = require("./firebase");
+const contentRoutes = require("./routes");
 
 const PORT = Number(process.env.PORT) || 4000;
 const KINDS = new Set(["images", "audio"]);
@@ -29,7 +31,9 @@ app.set("trust proxy", true);
 app.use(
   cors({
     origin: (origin, cb) => cb(null, !origin || allowedOrigins.includes(origin)),
-    methods: ["GET", "HEAD"],
+    methods: ["GET", "HEAD", "POST", "PUT", "DELETE"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+    maxAge: 600,
     exposedHeaders: ["Content-Length", "Content-Range", "Accept-Ranges", "ETag"],
   })
 );
@@ -148,14 +152,35 @@ app.get("/media/:kind/*objectPath", async (req, res, next) => {
     if (!res.headersSent) res.status(502).end();
     else res.destroy(err);
   });
-  req.on("close", () => stream.destroy());
+  // Stop downloading from storage when the visitor goes away. The storage library pipes its response
+  // into `stream` right after emitting "response", and piping into an already-destroyed stream throws
+  // outside any handler (crashing the server), so a visitor who leaves before that point is only
+  // acted on once the response has arrived.
+  let responded = false;
+  let clientGone = false;
+  stream.on("response", () => {
+    responded = true;
+    if (clientGone) setImmediate(() => stream.destroy());
+  });
+  res.on("close", () => {
+    if (res.writableFinished) return;
+    clientGone = true;
+    if (responded) stream.destroy();
+  });
   stream.pipe(res);
 });
+
+app.use(contentRoutes);
 
 app.use((req, res) => res.status(404).json({ error: "Not found" }));
 
 // Never leak internals (stack traces, bucket names) to clients.
 app.use((err, req, res, _next) => {
+  // Validation and conflict errors carry a status and a message written for the editor.
+  if (err.status && err.status < 500) {
+    if (!res.headersSent) res.status(err.status).json({ error: err.expose === false ? "Bad request" : err.message });
+    return;
+  }
   console.error(err);
   if (!res.headersSent) res.status(500).json({ error: "Internal server error" });
 });

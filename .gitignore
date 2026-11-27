@@ -8,3 +8,6 @@ node_modules/
 webp-export/
 audio-export/
 !.env.example
+
+# editor QR codes (secrets)
+server/editor-setup/
